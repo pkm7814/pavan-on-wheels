@@ -19,7 +19,7 @@ Every save publishes automatically in about a minute.
 Photos: JPG/PNG/WebP (not HEIC). They are resized and their location data removed automatically.
 
 ## Technical
-Python static site (`build.py`, Jinja2 templates in `templates/`) → tests (`tests/`) → GitHub Pages
+Python static site (`build.py`, Jinja2 templates in `templates/`) → tests (`tests/`) → `gh-pages` branch → GitHub Pages
 via GitHub Actions on every push to `main`. Fonts (Fraunces, Inter) and the map library (Leaflet) are
 self-hosted; map tiles © OpenStreetMap contributors. No trackers, no cookies.
 
