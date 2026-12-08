@@ -1,0 +1,28 @@
+site_name: Dr. Pavan on Wheels
+owner: Dr. Pavan Kumar Meena
+tagline: Roads, rides and the places in between — the travel journal of Dr. Pavan Kumar Meena.
+hero_image: /gallery-photos/tungnath-14.jpg
+hero_alt: A motorcycle parked by a mountain road above a Himalayan river
+intro: |-
+  I'm a geotechnical engineer by profession — I study how hill slopes behave in earthquakes.
+  Outside work I'm happiest on the road: on a motorbike, on a mountain trail, or wandering a new city
+  after a conference. This site is where I keep the photos, rides and stories.
+home_base: Jaipur, Rajasthan
+current_base: IIT Mandi, Himachal Pradesh
+professional_site: https://pkm7814.github.io/my-professional-website/
+instagram: ""
+youtube: ""
+strava: ""
+nav:
+  - label: Home
+    url: /
+  - label: Journeys
+    url: /journeys/
+  - label: Rides
+    url: /rides/
+  - label: Stories
+    url: /stories/
+  - label: About
+    url: /about/
+intro_image: /gallery-photos/munsiyari-12.jpg
+intro_alt: A cup of chai with the snow peaks above Munsiyari

@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% from "_macros.html" import img %}
+{% block main %}
+<header class="page-head wrap">
+  <p class="kicker">Rides</p>
+  <h1>The ride log</h1>
+  <p class="lead">{{ rides.intro }}</p>
+</header>
+
+{% if rides.rides %}
+<section class="wrap odo odo-light">
+  <div class="odo-item"><span class="odo-num">{{ stats.rides }}</span><span class="odo-label">rides</span></div>
+  <div class="odo-item"><span class="odo-num">{{ stats.km|km or "—" }}</span><span class="odo-label">km logged</span></div>
+</section>
+{% endif %}
+
+{% if rides.bikes %}
+<section class="section wrap">
+  <h2>In the garage</h2>
+  <div class="grid grid-3">
+    {% for b in rides.bikes %}
+    <article class="card bike">
+      {% if b.photo_obj %}<div class="card-media">{{ img(b.photo_obj) }}</div>{% endif %}
+      <div class="card-body"><h3>{{ b.name }}</h3>{% if b.since %}<p class="eyebrow">Riding since {{ b.since }}</p>{% endif %}{% if b.note %}<p class="muted">{{ b.note }}</p>{% endif %}</div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="section wrap">
+  {% if rides.rides %}
+  <ol class="ridelog">
+    {% for r in rides.rides %}
+    <li class="ride">
+      <div class="ride-date">{{ r.date }}</div>
+      <div class="ride-main">
+        <h3>{{ r.title }}</h3>
+        <p class="ride-route">{% if r.start %}{{ r.start }}{% endif %}{% if r.via %} <span class="dash">→</span> {{ r.via }}{% endif %}{% if r.end %} <span class="dash">→</span> {{ r.end }}{% endif %}</p>
+        {% if r.highlights %}<div class="muted">{{ r.highlights|md }}</div>{% endif %}
+        {% if r.journey_link %}<a class="more" href="{{ r.journey_link.url }}">Photos: {{ r.journey_link.title }} →</a>{% endif %}
+      </div>
+      <dl class="ride-nums">
+        {% if r.km %}<div><dt>km</dt><dd>{{ r.km|km }}</dd></div>{% endif %}
+        {% if r.day_count %}<div><dt>days</dt><dd>{{ r.day_count|int }}</dd></div>{% endif %}
+        {% if r.bike %}<div><dt>bike</dt><dd>{{ r.bike }}</dd></div>{% endif %}
+      </dl>
+    </li>
+    {% endfor %}
+  </ol>
+  {% else %}
+  <div class="empty-road">
+    <div class="road road-short" aria-hidden="true"></div>
+    <h2>Engine's warming up</h2>
+    <p>The first rides are being written into the log — route, distance, days on the road and the highlights. Meanwhile, here's the view from the saddle.</p>
+  </div>
+  {% endif %}
+</section>
+
+{% if rides.road_photos %}
+<section class="section wrap">
+  <h2>From the saddle</h2>
+  <div class="strip">
+    {% for p in rides.road_photos %}
+    <a class="lb-item strip-item" href="{{ p.full }}" data-group="road" data-caption="{{ p.caption }}">{{ img(p, sizes="(max-width: 700px) 80vw, 25vw") }}<span class="cap">{{ p.caption }}</span></a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}

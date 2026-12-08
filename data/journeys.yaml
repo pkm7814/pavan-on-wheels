@@ -1,0 +1,264 @@
+# Journeys = places you have been. Edit in the admin editor (Journeys).
+# region: india | abroad.  lat/lng: Google Maps → right-click the place → click the numbers to copy.
+journeys:
+- title: Hong Kong
+  area: Hong Kong
+  country: Hong Kong SAR
+  region: abroad
+  date: December 2025
+  kind: Conference trip
+  lat: 22.2783
+  lng: 114.1747
+  summary: Presented a paper at the 17th IACMAG conference, then explored the city — Tian Tan Buddha on Lantau Island, the
+    Quarry Bay “Monster Building” and the old double-decker trams.
+  cover: /gallery-photos/hong-kong-02.jpg
+  hidden: false
+  photos:
+  - image: /gallery-photos/hong-kong-01.jpg
+  - image: /gallery-photos/hong-kong-02.jpg
+    caption: Tian Tan Buddha, Lantau Island
+  - image: /gallery-photos/hong-kong-03.jpg
+  - image: /gallery-photos/hong-kong-04.jpg
+  - image: /gallery-photos/hong-kong-05.jpg
+    caption: Yick Cheong Building, Quarry Bay
+  - image: /gallery-photos/hong-kong-06.jpg
+    caption: Hong Kong tram
+- title: Macao
+  area: Macao
+  country: Macao SAR
+  region: abroad
+  date: December 2025
+  kind: Day trip
+  lat: 22.1987
+  lng: 113.5439
+  summary: A one-day visit from Hong Kong during the IACMAG 2025 trip.
+  cover: ''
+  hidden: false
+  photos: []
+- title: Munsiyari
+  area: Uttarakhand
+  country: India
+  region: india
+  date: March 2025
+  kind: Travel
+  lat: 30.0676
+  lng: 80.2387
+  summary: Kumaon Himalaya in Pithoragarh district — snow peaks over the town, waterfalls and forest roads, with the Katarmal
+    Sun Temple on the way.
+  cover: /gallery-photos/munsiyari-12.jpg
+  hidden: false
+  photos:
+  - image: /gallery-photos/munsiyari-01.jpg
+  - image: /gallery-photos/munsiyari-02.jpg
+  - image: /gallery-photos/munsiyari-03.jpg
+    caption: Katarmal Sun Temple
+  - image: /gallery-photos/munsiyari-04.jpg
+    caption: Katarmal Sun Temple (ASI-protected monument)
+  - image: /gallery-photos/munsiyari-05.jpg
+  - image: /gallery-photos/munsiyari-06.jpg
+  - image: /gallery-photos/munsiyari-07.jpg
+  - image: /gallery-photos/munsiyari-08.jpg
+  - image: /gallery-photos/munsiyari-09.jpg
+  - image: /gallery-photos/munsiyari-10.jpg
+  - image: /gallery-photos/munsiyari-11.jpg
+  - image: /gallery-photos/munsiyari-12.jpg
+    caption: The Himalaya from Munsiyari
+  - image: /gallery-photos/munsiyari-13.jpg
+  - image: /gallery-photos/munsiyari-14.jpg
+  - image: /gallery-photos/munsiyari-15.jpg
+  - image: /gallery-photos/munsiyari-16.jpg
+  - image: /gallery-photos/munsiyari-17.jpg
+  - image: /gallery-photos/munsiyari-18.jpg
+- title: Jaisalmer
+  area: Rajasthan
+  country: India
+  region: india
+  date: January 2025
+  kind: Travel
+  lat: 26.9157
+  lng: 70.9083
+  summary: The Golden City of the Thar Desert — Jaisalmer Fort by day and night, carved sandstone havelis and narrow golden
+    lanes.
+  cover: /gallery-photos/jaisalmer-07.jpg
+  hidden: false
+  photos:
+  - image: /gallery-photos/jaisalmer-01.jpg
+  - image: /gallery-photos/jaisalmer-02.jpg
+    caption: Jaisalmer Fort
+  - image: /gallery-photos/jaisalmer-03.jpg
+  - image: /gallery-photos/jaisalmer-04.jpg
+  - image: /gallery-photos/jaisalmer-05.jpg
+  - image: /gallery-photos/jaisalmer-06.jpg
+  - image: /gallery-photos/jaisalmer-07.jpg
+    caption: Jaisalmer Fort at night
+  - image: /gallery-photos/jaisalmer-08.jpg
+  - image: /gallery-photos/jaisalmer-09.jpg
+    caption: Jaisalmer Fort
+  - image: /gallery-photos/jaisalmer-10.jpg
+  - image: /gallery-photos/jaisalmer-11.jpg
+  - image: /gallery-photos/jaisalmer-12.jpg
+  - image: /gallery-photos/jaisalmer-13.jpg
+  - image: /gallery-photos/jaisalmer-14.jpg
+  - image: /gallery-photos/jaisalmer-15.jpg
+  - image: /gallery-photos/jaisalmer-16.jpg
+  - image: /gallery-photos/jaisalmer-17.jpg
+  - image: /gallery-photos/jaisalmer-18.jpg
+  - image: /gallery-photos/jaisalmer-19.jpg
+  - image: /gallery-photos/jaisalmer-20.jpg
+  - image: /gallery-photos/jaisalmer-21.jpg
+  - image: /gallery-photos/jaisalmer-22.jpg
+  - image: /gallery-photos/jaisalmer-23.jpg
+  - image: /gallery-photos/jaisalmer-24.jpg
+  - image: /gallery-photos/jaisalmer-25.jpg
+  - image: /gallery-photos/jaisalmer-26.jpg
+  - image: /gallery-photos/jaisalmer-27.jpg
+  - image: /gallery-photos/jaisalmer-28.jpg
+  - image: /gallery-photos/jaisalmer-29.jpg
+  - image: /gallery-photos/jaisalmer-30.jpg
+  - image: /gallery-photos/jaisalmer-31.jpg
+  - image: /gallery-photos/jaisalmer-32.jpg
+  - image: /gallery-photos/jaisalmer-33.jpg
+- title: Chopta – Tungnath
+  area: Uttarakhand
+  country: India
+  region: india
+  date: October 2024
+  kind: Travel
+  lat: 30.4894
+  lng: 79.2153
+  summary: Chopta meadows and the climb to Tungnath, with wide views of the Garhwal Himalaya and long mountain roads along
+    the river.
+  cover: /gallery-photos/tungnath-08.jpg
+  hidden: false
+  photos:
+  - image: /gallery-photos/tungnath-01.jpg
+  - image: /gallery-photos/tungnath-02.jpg
+  - image: /gallery-photos/tungnath-03.jpg
+  - image: /gallery-photos/tungnath-04.jpg
+  - image: /gallery-photos/tungnath-05.jpg
+  - image: /gallery-photos/tungnath-06.jpg
+  - image: /gallery-photos/tungnath-07.jpg
+  - image: /gallery-photos/tungnath-08.jpg
+  - image: /gallery-photos/tungnath-09.jpg
+  - image: /gallery-photos/tungnath-10.jpg
+  - image: /gallery-photos/tungnath-11.jpg
+  - image: /gallery-photos/tungnath-12.jpg
+  - image: /gallery-photos/tungnath-13.jpg
+  - image: /gallery-photos/tungnath-14.jpg
+  - image: /gallery-photos/tungnath-15.jpg
+  - image: /gallery-photos/tungnath-16.jpg
+  - image: /gallery-photos/tungnath-17.jpg
+  - image: /gallery-photos/tungnath-18.jpg
+  - image: /gallery-photos/tungnath-19.jpg
+  - image: /gallery-photos/tungnath-20.jpg
+  - image: /gallery-photos/tungnath-21.jpg
+- title: Osaka
+  area: Japan
+  country: Japan
+  region: abroad
+  date: May 2024
+  kind: Conference trip
+  lat: 34.6937
+  lng: 135.5023
+  summary: 8th International Conference on Earthquake Geotechnical Engineering (8ICEGE 2024) — conference days and evening
+    walks along Osaka’s canals.
+  cover: /gallery-photos/osaka-04.jpg
+  hidden: false
+  photos:
+  - image: /gallery-photos/osaka-01.jpg
+    caption: Osaka International Convention Center (Grand Cube Osaka) — venue of 8ICEGE 2024
+  - image: /gallery-photos/osaka-02.jpg
+  - image: /gallery-photos/osaka-03.jpg
+  - image: /gallery-photos/osaka-04.jpg
+  - image: /gallery-photos/osaka-05.jpg
+- title: Hiroshima
+  area: Japan
+  country: Japan
+  region: abroad
+  date: May 2024
+  kind: Travel
+  lat: 34.3955
+  lng: 132.4536
+  summary: A visit during the 8ICEGE trip — the Atomic Bomb Dome, Hiroshima Castle, riverside greens and the city trams.
+  cover: /gallery-photos/hiroshima-02.jpg
+  hidden: false
+  photos:
+  - image: /gallery-photos/hiroshima-01.jpg
+    caption: Atomic Bomb Dome, Hiroshima Peace Memorial
+  - image: /gallery-photos/hiroshima-02.jpg
+    caption: Atomic Bomb Dome, Hiroshima Peace Memorial
+  - image: /gallery-photos/hiroshima-03.jpg
+    caption: Atomic Bomb Dome, Hiroshima Peace Memorial
+  - image: /gallery-photos/hiroshima-04.jpg
+  - image: /gallery-photos/hiroshima-05.jpg
+  - image: /gallery-photos/hiroshima-06.jpg
+  - image: /gallery-photos/hiroshima-07.jpg
+  - image: /gallery-photos/hiroshima-08.jpg
+    caption: Hiroshima Castle
+  - image: /gallery-photos/hiroshima-09.jpg
+  - image: /gallery-photos/hiroshima-10.jpg
+    caption: Hiroshima tram
+- title: Mussoorie
+  area: Uttarakhand
+  country: India
+  region: india
+  date: February 2024
+  kind: Travel
+  lat: 30.4598
+  lng: 78.0644
+  summary: The Queen of the Hills — sunsets over the ridges and the lights of the Doon valley at night.
+  cover: /gallery-photos/mussoorie-05.jpg
+  hidden: false
+  photos:
+  - image: /gallery-photos/mussoorie-01.jpg
+  - image: /gallery-photos/mussoorie-02.jpg
+  - image: /gallery-photos/mussoorie-03.jpg
+  - image: /gallery-photos/mussoorie-04.jpg
+  - image: /gallery-photos/mussoorie-05.jpg
+  - image: /gallery-photos/mussoorie-06.jpg
+  - image: /gallery-photos/mussoorie-07.jpg
+  - image: /gallery-photos/mussoorie-08.jpg
+  - image: /gallery-photos/mussoorie-09.jpg
+  - image: /gallery-photos/mussoorie-10.jpg
+  - image: /gallery-photos/mussoorie-11.jpg
+  - image: /gallery-photos/mussoorie-12.jpg
+- title: Astana
+  area: Kazakhstan
+  country: Kazakhstan
+  region: abroad
+  date: August 2023
+  kind: Conference trip
+  lat: 51.1694
+  lng: 71.4491
+  summary: 17th Asian Regional Conference on Soil Mechanics and Geotechnical Engineering (17ARC) — paper presented; the Bayterek
+    tower, flower-lined boulevards and the city by night.
+  cover: /gallery-photos/astana-18.jpg
+  hidden: false
+  photos:
+  - image: /gallery-photos/astana-01.jpg
+  - image: /gallery-photos/astana-02.jpg
+  - image: /gallery-photos/astana-03.jpg
+  - image: /gallery-photos/astana-04.jpg
+  - image: /gallery-photos/astana-05.jpg
+    caption: Nur Alem sphere, EXPO 2017 site
+  - image: /gallery-photos/astana-06.jpg
+  - image: /gallery-photos/astana-07.jpg
+  - image: /gallery-photos/astana-08.jpg
+  - image: /gallery-photos/astana-09.jpg
+  - image: /gallery-photos/astana-10.jpg
+  - image: /gallery-photos/astana-11.jpg
+  - image: /gallery-photos/astana-12.jpg
+    caption: At the 17ARC conference venue
+  - image: /gallery-photos/astana-13.jpg
+    caption: Nur Alem sphere, EXPO 2017 site
+  - image: /gallery-photos/astana-14.jpg
+  - image: /gallery-photos/astana-15.jpg
+  - image: /gallery-photos/astana-16.jpg
+  - image: /gallery-photos/astana-17.jpg
+  - image: /gallery-photos/astana-18.jpg
+    caption: Baiterek Tower, Astana
+  - image: /gallery-photos/astana-19.jpg
+  - image: /gallery-photos/astana-20.jpg
+  - image: /gallery-photos/astana-21.jpg
+  - image: /gallery-photos/astana-22.jpg
+    caption: Indian delegation at 17ARC

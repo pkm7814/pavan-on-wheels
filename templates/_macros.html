@@ -1,0 +1,51 @@
+{% macro img(p, cls="", sizes="(max-width: 700px) 100vw, 33vw", eager=false) -%}
+<img class="{{ cls }}" src="{{ p.thumb }}" srcset="{{ p.thumb }} {{ p.thumb_w }}w, {{ p.full }} {{ p.full_w }}w" sizes="{{ sizes }}" width="{{ p.thumb_w }}" height="{{ p.thumb_h }}" alt="{{ p.alt }}"{% if not eager %} loading="lazy"{% endif %} decoding="async">
+{%- endmacro %}
+
+{% macro journey_card(j) -%}
+<article class="card j-card" data-region="{{ j.region }}">
+  <a href="{{ j.url }}" class="card-link">
+    <div class="card-media">
+      {% if j.cover_photo %}{{ img(j.cover_photo) }}{% else %}<div class="no-photo">Photos coming soon</div>{% endif %}
+      <span class="badge badge-{{ j.region }}">{{ "India" if j.region == "india" else "Abroad" }}</span>
+    </div>
+    <div class="card-body">
+      <p class="eyebrow">{{ j.date }}{% if j.kind %} · {{ j.kind }}{% endif %}</p>
+      <h3>{{ j.title }}</h3>
+      <p class="muted">{{ j.area }}{% if j.photo_list %} · {{ j.photo_list|length }} photos{% endif %}</p>
+    </div>
+  </a>
+</article>
+{%- endmacro %}
+
+{% macro story_card(s) -%}
+<article class="card s-card">
+  <a href="{{ s.url }}" class="card-link">
+    {% if s.cover_photo %}<div class="card-media">{{ img(s.cover_photo) }}</div>{% endif %}
+    <div class="card-body">
+      <p class="eyebrow">{{ s.date_text }}</p>
+      <h3>{{ s.title }}</h3>
+      {% if s.summary %}<p class="muted">{{ s.summary }}</p>{% endif %}
+      <span class="more">Read story →</span>
+    </div>
+  </a>
+</article>
+{%- endmacro %}
+
+{% macro photo_grid(list, group) -%}
+<div class="masonry">
+  {% for p in list %}
+  <a class="lb-item" href="{{ p.full }}" data-group="{{ group }}" data-caption="{{ p.caption }}">
+    {{ img(p, sizes="(max-width: 600px) 50vw, (max-width: 1000px) 33vw, 25vw") }}
+    {% if p.caption %}<span class="cap">{{ p.caption }}</span>{% endif %}
+  </a>
+  {% endfor %}
+</div>
+{%- endmacro %}
+
+{% macro map_block(map_data, height="tall") -%}
+<div class="map map-{{ height }}" data-map role="region" aria-label="Map of places visited">
+  <noscript><p class="muted">Turn on JavaScript to see the map.</p></noscript>
+</div>
+<script type="application/json" class="map-data">{{ map_data|safe }}</script>
+{%- endmacro %}

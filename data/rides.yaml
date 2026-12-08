@@ -1,0 +1,27 @@
+# Ride log. Add rides in the admin editor (Rides). Leave a field empty if you don't know it.
+intro: Every ride gets a line here — route, distance, days on the road and what made it worth it.
+bikes: []
+#  - name: "e.g. Royal Enfield Himalayan"
+#    since: "2024"
+#    note: "Short line about the bike"
+#    photo: /gallery-photos/xyz.jpg
+rides: []
+#  - title: Delhi to Chopta
+#    date: October 2024
+#    start: Delhi
+#    end: Chopta
+#    via: Rishikesh, Rudraprayag
+#    distance_km: 420
+#    days: 2
+#    bike: (name from bikes list)
+#    highlights: Text…
+#    journey: Chopta – Tungnath      # links the ride to a journey (photos + map pin)
+road_photos:
+  - image: /gallery-photos/tungnath-14.jpg
+    caption: Break by the river on a Himalayan highway
+  - image: /gallery-photos/munsiyari-14.jpg
+    caption: The view from the saddle — forest road in Kumaon
+  - image: /gallery-photos/tungnath-18.jpg
+    caption: Mountain road, Garhwal
+  - image: /gallery-photos/mussoorie-01.jpg
+    caption: Night road, Mussoorie

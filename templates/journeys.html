@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% from "_macros.html" import journey_card, map_block %}
+{% block main %}
+<header class="page-head wrap">
+  <p class="kicker">Journeys</p>
+  <h1>Every place, every photo</h1>
+  <p class="lead">{{ stats.places }} places across {{ stats.countries }} countries &amp; regions — tap a pin or a card to open the photos.</p>
+</header>
+<section class="wrap">{{ map_block(map_data) }}</section>
+<section class="section wrap">
+  <div class="filters" role="group" aria-label="Filter journeys">
+    <button class="chip" data-filter="all" aria-pressed="true">All</button>
+    <button class="chip" data-filter="india" aria-pressed="false">India</button>
+    <button class="chip" data-filter="abroad" aria-pressed="false">Abroad</button>
+  </div>
+  <div class="grid grid-3 j-grid">
+    {% for j in journeys %}{{ journey_card(j) }}{% endfor %}
+  </div>
+</section>
+{% endblock %}

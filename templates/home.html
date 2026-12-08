@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% from "_macros.html" import img, journey_card, story_card, map_block %}
+{% block body_class %}home{% endblock %}
+{% block topbar_class %} over-hero{% endblock %}
+{% block main %}
+<section class="hero">
+  {% if hero %}<img class="hero-img" src="{{ hero.full }}" width="{{ hero.full_w }}" height="{{ hero.full_h }}" alt="{{ hero.alt }}" fetchpriority="high">{% endif %}
+  <div class="hero-shade"></div>
+  <div class="wrap hero-text">
+    <p class="hero-eyebrow">The travel journal of {{ site.owner }}</p>
+    <h1><span class="hero-dr">Dr.</span> Pavan<br><em>on Wheels</em></h1>
+    <p class="hero-tag">{{ site.tagline.split("—")[0] | trim }}</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="/journeys/">Explore journeys</a>
+      <a class="btn btn-ghost" href="/rides/">The ride log</a>
+    </div>
+  </div>
+</section>
+
+<section class="odo-band">
+  <div class="wrap odo">
+    <div class="odo-item"><span class="odo-num">{{ stats.places }}</span><span class="odo-label">places</span></div>
+    <div class="odo-item"><span class="odo-num">{{ stats.countries }}</span><span class="odo-label">countries &amp; regions</span></div>
+    <div class="odo-item"><span class="odo-num">{{ stats.photos }}</span><span class="odo-label">photos</span></div>
+    {% if stats.km %}<div class="odo-item"><span class="odo-num">{{ stats.km|km }}</span><span class="odo-label">km ridden</span></div>
+    {% else %}<div class="odo-item"><span class="odo-num">∞</span><span class="odo-label">km still to ride</span></div>{% endif %}
+  </div>
+</section>
+
+<section class="section wrap intro{% if intro_photo %} has-photo{% endif %}">
+  <div class="intro-text">
+    <p class="kicker">Namaste, I'm Pavan</p>
+    <div class="lead">{{ site.intro|md }}</div>
+    <p class="muted">Home: {{ site.home_base }} · Base: {{ site.current_base }}</p>
+    <a class="more" href="/about/">More about me →</a>
+  </div>
+  {% if intro_photo %}<figure class="intro-photo"><img src="{{ intro_photo.full }}" alt="{{ intro_photo.alt }}" width="{{ intro_photo.full_w }}" height="{{ intro_photo.full_h }}" loading="lazy"></figure>{% endif %}
+</section>
+
+<section class="section wrap">
+  <div class="section-head">
+    <div><p class="kicker">Latest journeys</p><h2>Where the road went</h2></div>
+    <a class="more" href="/journeys/">All {{ journeys|length }} journeys →</a>
+  </div>
+  <div class="grid grid-4">
+    {% for j in (journeys|selectattr('photo_list')|list)[:4] %}{{ journey_card(j) }}{% endfor %}
+  </div>
+</section>
+
+<section class="section map-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker">Pins on the map</p><h2>From the Thar to the Himalaya — and beyond</h2></div>
+    </div>
+    {{ map_block(map_data) }}
+  </div>
+</section>
+
+{% if rides.road_photos %}
+<section class="section wrap">
+  <div class="section-head">
+    <div><p class="kicker">From the saddle</p><h2>Life on two wheels</h2></div>
+    <a class="more" href="/rides/">Ride log →</a>
+  </div>
+  <div class="strip">
+    {% for p in rides.road_photos %}
+    <a class="lb-item strip-item" href="{{ p.full }}" data-group="road" data-caption="{{ p.caption }}">{{ img(p, sizes="(max-width: 700px) 80vw, 25vw") }}<span class="cap">{{ p.caption }}</span></a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if stories %}
+<section class="section wrap">
+  <div class="section-head">
+    <div><p class="kicker">Stories</p><h2>Notes from the road</h2></div>
+    <a class="more" href="/stories/">All stories →</a>
+  </div>
+  <div class="grid grid-3">{% for s in stories[:3] %}{{ story_card(s) }}{% endfor %}</div>
+</section>
+{% endif %}
+
+<section class="section wrap">
+  <div class="twin">
+    <div>
+      <p class="kicker">The other half</p>
+      <h2>By day, slopes and earthquakes</h2>
+      <p>When I'm not on the road, I'm a geotechnical engineer working on seismic slope stability and disaster-resilient infrastructure. My research, publications and CV live on my professional website.</p>
+    </div>
+    <a class="btn btn-primary" href="{{ site.professional_site }}">Visit professional website ↗</a>
+  </div>
+</section>
+{% endblock %}

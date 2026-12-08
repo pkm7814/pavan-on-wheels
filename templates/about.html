@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block main %}
+<header class="page-head wrap">
+  <p class="kicker">{{ page.title }}</p>
+  <h1>{{ page.subtitle }}</h1>
+</header>
+<section class="section wrap about">
+  {% if photo %}<figure class="about-photo"><img src="{{ photo.full }}" alt="{{ photo.alt }}" width="{{ photo.full_w }}" height="{{ photo.full_h }}"></figure>{% endif %}
+  <div class="prose">
+    {{ content }}
+    {% if rides.bikes %}<h2>What I ride</h2><ul>{% for b in rides.bikes %}<li><strong>{{ b.name }}</strong>{% if b.since %} — since {{ b.since }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+    <p class="about-btns"><a class="btn btn-primary" href="{{ site.professional_site }}">Professional website ↗</a> <a class="btn btn-ghost-dark" href="/journeys/">See the journeys</a></p>
+  </div>
+</section>
+{% endblock %}

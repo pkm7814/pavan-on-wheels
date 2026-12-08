@@ -1,0 +1,6 @@
+# ---------------------------------------------------------------
+# TECHNICAL SETTINGS (not shown in the admin editor).
+# Everything you normally change is in data/ and content/ — use the admin editor.
+# ---------------------------------------------------------------
+base_url: "https://pkm7814.github.io/pavan-on-wheels"
+admin_url: "https://app.pagescms.org/pkm7814/pavan-on-wheels/main"

@@ -1,0 +1,142 @@
+# Admin editor (Pages CMS — https://app.pagescms.org). Sign in with GitHub.
+# Every save is a commit to `main`, which rebuilds and publishes the site in about a minute.
+media:
+  - name: photos
+    label: Photos
+    input: gallery/photos
+    output: /gallery-photos
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+
+content:
+  - name: profile
+    label: Site settings & home page
+    type: file
+    path: data/profile.yaml
+    format: yaml
+    fields:
+      - { name: site_name, label: Website name, type: string }
+      - { name: owner, label: Your name, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: hero_image, label: Big home-page photo, type: image, options: { media: photos } }
+      - { name: hero_alt, label: Describe the big photo (for blind visitors), type: string }
+      - { name: intro, label: Home page introduction, type: text }
+      - { name: intro_image, label: Photo next to the introduction, type: image, options: { media: photos } }
+      - { name: intro_alt, label: Describe that photo, type: string }
+      - { name: home_base, label: Home town, type: string }
+      - { name: current_base, label: Current base, type: string }
+      - { name: professional_site, label: Professional website link, type: string }
+      - { name: instagram, label: Instagram link (optional), type: string }
+      - { name: youtube, label: YouTube link (optional), type: string }
+      - { name: strava, label: Strava link (optional), type: string }
+      - name: nav
+        label: Top menu
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: url, label: Link, type: string }
+
+  - name: journeys
+    label: Journeys (places + photos)
+    type: file
+    path: data/journeys.yaml
+    format: yaml
+    fields:
+      - name: journeys
+        label: Journeys
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title} — {date}" } }
+        fields:
+          - { name: title, label: Place name, type: string, required: true }
+          - { name: area, label: "State / country (e.g. Uttarakhand)", type: string }
+          - { name: country, label: Country, type: string }
+          - name: region
+            label: India or abroad
+            type: select
+            options: { values: [india, abroad] }
+          - { name: date, label: "When (e.g. October 2024)", type: string }
+          - { name: kind, label: "Type (Travel, Bike ride, Conference trip, Trek…)", type: string }
+          - { name: lat, label: "Map latitude (Google Maps → right-click the place → copy the numbers; first number)", type: number }
+          - { name: lng, label: "Map longitude (second number)", type: number }
+          - { name: summary, label: Short description, type: text }
+          - { name: story, label: Longer write-up (optional), type: rich-text, options: { format: markdown } }
+          - { name: cover, label: Cover photo, type: image, options: { media: photos } }
+          - { name: hidden, label: Hide this journey, type: boolean }
+          - name: photos
+            label: Photos
+            type: object
+            list: { collapsible: { collapsed: true, summary: "{caption}" } }
+            fields:
+              - { name: image, label: Photo, type: image, options: { media: photos } }
+              - { name: caption, label: Caption (optional), type: string }
+
+  - name: rides
+    label: Rides & bikes
+    type: file
+    path: data/rides.yaml
+    format: yaml
+    fields:
+      - { name: intro, label: Rides page introduction, type: text }
+      - name: bikes
+        label: My bikes
+        type: object
+        list: true
+        fields:
+          - { name: name, label: "Bike (e.g. Royal Enfield Himalayan)", type: string }
+          - { name: since, label: Riding it since, type: string }
+          - { name: note, label: Short note, type: text }
+          - { name: photo, label: Photo, type: image, options: { media: photos } }
+          - { name: hidden, label: Hide, type: boolean }
+      - name: rides
+        label: Ride log
+        type: object
+        list: { collapsible: { collapsed: true, summary: "{title} — {date}" } }
+        fields:
+          - { name: title, label: Ride name, type: string, required: true }
+          - { name: date, label: "When (e.g. October 2024)", type: string }
+          - { name: start, label: From, type: string }
+          - { name: via, label: Via (optional), type: string }
+          - { name: end, label: To, type: string }
+          - { name: distance_km, label: Distance (km), type: number }
+          - { name: days, label: Days on the road, type: number }
+          - { name: bike, label: Bike, type: string }
+          - { name: highlights, label: Highlights, type: text }
+          - { name: journey, label: "Linked journey (type its exact place name to link the photos)", type: string }
+          - { name: hidden, label: Hide, type: boolean }
+      - name: road_photos
+        label: '"From the saddle" photos'
+        type: object
+        list: true
+        fields:
+          - { name: image, label: Photo, type: image, options: { media: photos } }
+          - { name: caption, label: Caption, type: string }
+
+  - name: stories
+    label: Stories (blog)
+    type: collection
+    path: content/stories
+    format: yaml-frontmatter
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view: { fields: [title, date, draft], primary: title, sort: [date] }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date }
+      - { name: summary, label: One-line summary, type: string }
+      - { name: cover, label: Cover photo, type: image, options: { media: photos } }
+      - { name: cover_alt, label: Describe the cover photo, type: string }
+      - { name: journey, label: "Linked journey (exact place name, optional)", type: string }
+      - { name: draft, label: Draft (not published yet), type: boolean }
+      - { name: body, label: Story, type: rich-text, options: { format: markdown, media: photos } }
+
+  - name: about
+    label: About page
+    type: file
+    path: content/about.md
+    format: yaml-frontmatter
+    fields:
+      - { name: title, label: Menu title, type: string }
+      - { name: subtitle, label: Heading, type: string }
+      - { name: photo, label: Photo, type: image, options: { media: photos } }
+      - { name: photo_alt, label: Describe the photo, type: string }
+      - { name: body, label: Text, type: rich-text, options: { format: markdown, media: photos } }

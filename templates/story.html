@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="story">
+  <header class="wrap narrow story-head">
+    <a class="back" href="/stories/">← All stories</a>
+    <p class="kicker">{{ s.date_text }}</p>
+    <h1>{{ s.title }}</h1>
+    {% if s.summary %}<p class="lead">{{ s.summary }}</p>{% endif %}
+  </header>
+  {% if s.cover_photo %}<figure class="wrap story-cover"><img src="{{ s.cover_photo.full }}" alt="{{ s.cover_photo.alt }}" width="{{ s.cover_photo.full_w }}" height="{{ s.cover_photo.full_h }}"></figure>{% endif %}
+  <div class="wrap narrow prose">{{ s.html }}</div>
+  {% if s.journey_link %}<p class="wrap narrow"><a class="btn btn-primary" href="{{ s.journey_link.url }}">See the photos from {{ s.journey_link.title }} →</a></p>{% endif %}
+</article>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="page-head wrap narrow">
+  <h1>Admin</h1>
+  <p>Edit the website at <a href="{{ site.admin_url }}">app.pagescms.org</a> (sign in with GitHub). Every save publishes in about a minute.</p>
+  <p>Show a small “Admin” link in the footer on this device:</p>
+  <p><button class="btn btn-primary" data-admin-link="on">Show admin link</button> <button class="btn btn-ghost-dark" data-admin-link="off">Hide</button></p>
+  <p class="admin-state muted"></p>
+</section>
+{% endblock %}

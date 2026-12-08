@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="{{ csp }}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+{% set full_title = page.title if url == "/" else (page.title ~ " · " ~ site.site_name) %}
+<title>{{ full_title }}</title>
+<meta name="description" content="{{ page.description or site.tagline }}">
+{% if noindex %}<meta name="robots" content="noindex">{% endif %}
+<meta property="og:title" content="{{ full_title }}">
+<meta property="og:description" content="{{ page.description or site.tagline }}">
+<meta property="og:type" content="website">
+{% if hero %}<meta property="og:image" content="{{ site.base_url }}{{ hero.full }}">{% endif %}
+<meta name="theme-color" content="#c8501e">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+{% if map_data is defined %}<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">{% endif %}
+<script src="/js/site.js" defer></script>
+{% if map_data is defined %}<script src="/vendor/leaflet/leaflet.js" defer></script><script src="/js/map.js" defer></script>{% endif %}
+</head>
+<body class="{% block body_class %}{% endblock %}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar{% block topbar_class %}{% endblock %}">
+  <div class="wrap topbar-in">
+    <a class="brand" href="/" aria-label="{{ site.site_name }} — home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3.5"/><circle cx="24" cy="24" r="5" fill="currentColor"/><path d="M24 4v15M24 29v15M4 24h15M29 24h15M9.9 9.9l10.6 10.6M27.5 27.5l10.6 10.6M38.1 9.9 27.5 20.5M20.5 27.5 9.9 38.1" stroke="currentColor" stroke-width="2"/></svg>
+      <span><span class="brand-dr">Dr.</span> Pavan <em>on Wheels</em></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span><span class="sr">Menu</span></button>
+    <nav id="nav" class="nav" aria-label="Main">
+      {% for item in site.nav %}
+      {% set active = (item.url == "/" and url == "/") or (item.url != "/" and url.startswith(item.url)) %}
+      <a href="{{ item.url }}"{% if active %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="footer">
+  <div class="road" aria-hidden="true"></div>
+  <div class="wrap footer-in">
+    <div>
+      <p class="footer-brand">{{ site.site_name }}</p>
+      <p class="muted">{{ site.tagline }}</p>
+    </div>
+    <div class="footer-links">
+      <a href="{{ site.professional_site }}">Professional website ↗</a>
+      {% if site.instagram %}<a href="{{ site.instagram }}" rel="me noopener">Instagram ↗</a>{% endif %}
+      {% if site.youtube %}<a href="{{ site.youtube }}" rel="me noopener">YouTube ↗</a>{% endif %}
+      {% if site.strava %}<a href="{{ site.strava }}" rel="me noopener">Strava ↗</a>{% endif %}
+      <a class="admin-link" href="{{ site.admin_url }}" hidden>Admin</a>
+    </div>
+    <p class="muted small">© {{ year }} {{ site.owner }} · All photos are my own; please ask before reusing them.</p>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Photo viewer">
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-prev" aria-label="Previous photo">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-next" aria-label="Next photo">›</button>
+</dialog>
+</body>
+</html>

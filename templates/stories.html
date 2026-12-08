@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "_macros.html" import story_card %}
+{% block main %}
+<header class="page-head wrap">
+  <p class="kicker">Stories</p>
+  <h1>Notes from the road</h1>
+  <p class="lead">Longer write-ups, for the trips that deserve more than photos.</p>
+</header>
+<section class="section wrap">
+  {% if stories %}<div class="grid grid-3">{% for s in stories %}{{ story_card(s) }}{% endfor %}</div>
+  {% else %}<p class="empty">The first story is on its way.</p>{% endif %}
+</section>
+{% endblock %}
