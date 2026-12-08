@@ -11,18 +11,30 @@ journeys:
   lng: 114.1747
   summary: Presented a paper at the 17th IACMAG conference, then explored the city — Tian Tan Buddha on Lantau Island, the
     Quarry Bay “Monster Building” and the old double-decker trams.
-  cover: /gallery-photos/hong-kong-02.jpg
+  cover: /gallery-photos/hong-kong-09.jpg
   hidden: false
   photos:
   - image: /gallery-photos/hong-kong-01.jpg
-  - image: /gallery-photos/hong-kong-02.jpg
-    caption: Tian Tan Buddha, Lantau Island
   - image: /gallery-photos/hong-kong-03.jpg
   - image: /gallery-photos/hong-kong-04.jpg
   - image: /gallery-photos/hong-kong-05.jpg
     caption: Yick Cheong Building, Quarry Bay
   - image: /gallery-photos/hong-kong-06.jpg
     caption: Hong Kong tram
+  - image: /gallery-photos/hong-kong-07.jpg
+  - image: /gallery-photos/hong-kong-08.jpg
+  - image: /gallery-photos/hong-kong-09.jpg
+    caption: Victoria Harbour
+  - image: /gallery-photos/hong-kong-10.jpg
+  - image: /gallery-photos/hong-kong-11.jpg
+  - image: /gallery-photos/hong-kong-12.jpg
+  - image: /gallery-photos/hong-kong-13.jpg
+    caption: Christmas lights in the city
+  - image: /gallery-photos/hong-kong-14.jpg
+  - image: /gallery-photos/hong-kong-15.jpg
+    caption: Sunset over the water
+  - image: /gallery-photos/hong-kong-16.jpg
+    caption: 1881 Heritage at night
 - title: Macao
   area: Macao
   country: Macao SAR
@@ -110,7 +122,6 @@ journeys:
   - image: /gallery-photos/jaisalmer-23.jpg
   - image: /gallery-photos/jaisalmer-24.jpg
   - image: /gallery-photos/jaisalmer-25.jpg
-  - image: /gallery-photos/jaisalmer-26.jpg
   - image: /gallery-photos/jaisalmer-27.jpg
   - image: /gallery-photos/jaisalmer-28.jpg
   - image: /gallery-photos/jaisalmer-29.jpg
@@ -118,6 +129,17 @@ journeys:
   - image: /gallery-photos/jaisalmer-31.jpg
   - image: /gallery-photos/jaisalmer-32.jpg
   - image: /gallery-photos/jaisalmer-33.jpg
+  - image: /gallery-photos/jaisalmer-34.jpg
+    caption: Open road into the Thar
+  - image: /gallery-photos/jaisalmer-35.jpg
+    caption: Sand dunes of the Thar
+  - image: /gallery-photos/jaisalmer-36.jpg
+    caption: Jaisalmer Fort at night
+  - image: /gallery-photos/jaisalmer-37.jpg
+  - image: /gallery-photos/jaisalmer-38.jpg
+  - image: /gallery-photos/jaisalmer-39.jpg
+  - image: /gallery-photos/jaisalmer-40.jpg
+  - image: /gallery-photos/jaisalmer-41.jpg
 - title: Chopta – Tungnath
   area: Uttarakhand
   country: India
@@ -152,6 +174,23 @@ journeys:
   - image: /gallery-photos/tungnath-19.jpg
   - image: /gallery-photos/tungnath-20.jpg
   - image: /gallery-photos/tungnath-21.jpg
+  - image: /gallery-photos/tungnath-22.jpg
+  - image: /gallery-photos/tungnath-23.jpg
+    caption: Riverside stop on the way to Chopta
+  - image: /gallery-photos/tungnath-24.jpg
+  - image: /gallery-photos/tungnath-25.jpg
+  - image: /gallery-photos/tungnath-26.jpg
+  - image: /gallery-photos/tungnath-27.jpg
+  - image: /gallery-photos/tungnath-28.jpg
+  - image: /gallery-photos/tungnath-29.jpg
+  - image: /gallery-photos/tungnath-30.jpg
+  - image: /gallery-photos/tungnath-31.jpg
+    caption: Helmet selfie on the Royal Enfield
+  - image: /gallery-photos/tungnath-32.jpg
+    caption: Garhwal road from the saddle
+  - image: /gallery-photos/tungnath-33.jpg
+  - image: /gallery-photos/tungnath-34.jpg
+    caption: The Garhwal Himalaya from Chopta
 - title: Osaka
   area: Japan
   country: Japan
@@ -171,6 +210,18 @@ journeys:
   - image: /gallery-photos/osaka-03.jpg
   - image: /gallery-photos/osaka-04.jpg
   - image: /gallery-photos/osaka-05.jpg
+  - image: /gallery-photos/osaka-06.jpg
+  - image: /gallery-photos/osaka-07.jpg
+  - image: /gallery-photos/osaka-08.jpg
+  - image: /gallery-photos/osaka-09.jpg
+  - image: /gallery-photos/osaka-10.jpg
+  - image: /gallery-photos/osaka-11.jpg
+  - image: /gallery-photos/osaka-12.jpg
+  - image: /gallery-photos/osaka-13.jpg
+  - image: /gallery-photos/osaka-14.jpg
+    caption: Kansai Airport
+  - image: /gallery-photos/osaka-15.jpg
+    caption: Leaving Japan
 - title: Hiroshima
   area: Japan
   country: Japan
@@ -252,13 +303,17 @@ journeys:
   - image: /gallery-photos/astana-13.jpg
     caption: Nur Alem sphere, EXPO 2017 site
   - image: /gallery-photos/astana-14.jpg
-  - image: /gallery-photos/astana-15.jpg
   - image: /gallery-photos/astana-16.jpg
   - image: /gallery-photos/astana-17.jpg
   - image: /gallery-photos/astana-18.jpg
     caption: Baiterek Tower, Astana
   - image: /gallery-photos/astana-19.jpg
-  - image: /gallery-photos/astana-20.jpg
   - image: /gallery-photos/astana-21.jpg
   - image: /gallery-photos/astana-22.jpg
-    caption: Indian delegation at 17ARC
+  - image: /gallery-photos/astana-23.jpg
+  - image: /gallery-photos/astana-24.jpg
+  - image: /gallery-photos/astana-25.jpg
+    caption: Nur Alem sphere, EXPO 2017 site
+  - image: /gallery-photos/astana-26.jpg
+    caption: Nur Alem sphere, EXPO 2017 site
+  - image: /gallery-photos/astana-27.jpg
