@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /pavan-on-wheels/admin/
+Sitemap: https://pkm7814.github.io/pavan-on-wheels/sitemap.xml
