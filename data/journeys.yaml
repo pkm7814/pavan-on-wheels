@@ -14,6 +14,12 @@ journeys:
   cover: /gallery-photos/hong-kong-09.jpg
   hidden: false
   photos:
+  - image: /gallery-photos/hong-kong-09.jpg
+    caption: Victoria Harbour
+  - image: /gallery-photos/hong-kong-14.jpg
+  - image: /gallery-photos/hong-kong-13.jpg
+    caption: Christmas lights in the city
+  - image: /gallery-photos/hong-kong-10.jpg
   - image: /gallery-photos/hong-kong-01.jpg
   - image: /gallery-photos/hong-kong-03.jpg
   - image: /gallery-photos/hong-kong-04.jpg
@@ -21,18 +27,6 @@ journeys:
     caption: Yick Cheong Building, Quarry Bay
   - image: /gallery-photos/hong-kong-06.jpg
     caption: Hong Kong tram
-  - image: /gallery-photos/hong-kong-07.jpg
-  - image: /gallery-photos/hong-kong-08.jpg
-  - image: /gallery-photos/hong-kong-09.jpg
-    caption: Victoria Harbour
-  - image: /gallery-photos/hong-kong-10.jpg
-  - image: /gallery-photos/hong-kong-11.jpg
-  - image: /gallery-photos/hong-kong-12.jpg
-  - image: /gallery-photos/hong-kong-13.jpg
-    caption: Christmas lights in the city
-  - image: /gallery-photos/hong-kong-14.jpg
-  - image: /gallery-photos/hong-kong-15.jpg
-    caption: Sunset over the water
   - image: /gallery-photos/hong-kong-16.jpg
     caption: 1881 Heritage at night
 - title: Macao
@@ -64,8 +58,6 @@ journeys:
   - image: /gallery-photos/munsiyari-02.jpg
   - image: /gallery-photos/munsiyari-03.jpg
     caption: Katarmal Sun Temple
-  - image: /gallery-photos/munsiyari-04.jpg
-    caption: Katarmal Sun Temple (ASI-protected monument)
   - image: /gallery-photos/munsiyari-05.jpg
   - image: /gallery-photos/munsiyari-06.jpg
   - image: /gallery-photos/munsiyari-07.jpg
@@ -79,7 +71,6 @@ journeys:
   - image: /gallery-photos/munsiyari-14.jpg
   - image: /gallery-photos/munsiyari-15.jpg
   - image: /gallery-photos/munsiyari-16.jpg
-  - image: /gallery-photos/munsiyari-17.jpg
   - image: /gallery-photos/munsiyari-18.jpg
 - title: Jaisalmer
   area: Rajasthan
@@ -94,6 +85,10 @@ journeys:
   cover: /gallery-photos/jaisalmer-07.jpg
   hidden: false
   photos:
+  - image: /gallery-photos/jaisalmer-36.jpg
+    caption: Jaisalmer Fort at night
+  - image: /gallery-photos/jaisalmer-34.jpg
+    caption: Open road into the Thar
   - image: /gallery-photos/jaisalmer-01.jpg
   - image: /gallery-photos/jaisalmer-02.jpg
     caption: Jaisalmer Fort
@@ -129,17 +124,6 @@ journeys:
   - image: /gallery-photos/jaisalmer-31.jpg
   - image: /gallery-photos/jaisalmer-32.jpg
   - image: /gallery-photos/jaisalmer-33.jpg
-  - image: /gallery-photos/jaisalmer-34.jpg
-    caption: Open road into the Thar
-  - image: /gallery-photos/jaisalmer-35.jpg
-    caption: Sand dunes of the Thar
-  - image: /gallery-photos/jaisalmer-36.jpg
-    caption: Jaisalmer Fort at night
-  - image: /gallery-photos/jaisalmer-37.jpg
-  - image: /gallery-photos/jaisalmer-38.jpg
-  - image: /gallery-photos/jaisalmer-39.jpg
-  - image: /gallery-photos/jaisalmer-40.jpg
-  - image: /gallery-photos/jaisalmer-41.jpg
 - title: Chopta – Tungnath
   area: Uttarakhand
   country: India
@@ -153,6 +137,12 @@ journeys:
   cover: /gallery-photos/tungnath-08.jpg
   hidden: false
   photos:
+  - image: /gallery-photos/tungnath-31.jpg
+    caption: Helmet selfie on the Royal Enfield
+  - image: /gallery-photos/tungnath-22.jpg
+  - image: /gallery-photos/tungnath-34.jpg
+    caption: The Garhwal Himalaya from Chopta
+  - image: /gallery-photos/tungnath-24.jpg
   - image: /gallery-photos/tungnath-01.jpg
   - image: /gallery-photos/tungnath-02.jpg
   - image: /gallery-photos/tungnath-03.jpg
@@ -174,23 +164,11 @@ journeys:
   - image: /gallery-photos/tungnath-19.jpg
   - image: /gallery-photos/tungnath-20.jpg
   - image: /gallery-photos/tungnath-21.jpg
-  - image: /gallery-photos/tungnath-22.jpg
-  - image: /gallery-photos/tungnath-23.jpg
-    caption: Riverside stop on the way to Chopta
-  - image: /gallery-photos/tungnath-24.jpg
-  - image: /gallery-photos/tungnath-25.jpg
   - image: /gallery-photos/tungnath-26.jpg
-  - image: /gallery-photos/tungnath-27.jpg
   - image: /gallery-photos/tungnath-28.jpg
   - image: /gallery-photos/tungnath-29.jpg
-  - image: /gallery-photos/tungnath-30.jpg
-  - image: /gallery-photos/tungnath-31.jpg
-    caption: Helmet selfie on the Royal Enfield
   - image: /gallery-photos/tungnath-32.jpg
     caption: Garhwal road from the saddle
-  - image: /gallery-photos/tungnath-33.jpg
-  - image: /gallery-photos/tungnath-34.jpg
-    caption: The Garhwal Himalaya from Chopta
 - title: Osaka
   area: Japan
   country: Japan
@@ -201,23 +179,17 @@ journeys:
   lng: 135.5023
   summary: 8th International Conference on Earthquake Geotechnical Engineering (8ICEGE 2024) — conference days and evening
     walks along Osaka’s canals.
-  cover: /gallery-photos/osaka-04.jpg
+  cover: /gallery-photos/osaka-10.jpg
   hidden: false
   photos:
+  - image: /gallery-photos/osaka-10.jpg
+  - image: /gallery-photos/osaka-08.jpg
+  - image: /gallery-photos/osaka-12.jpg
   - image: /gallery-photos/osaka-01.jpg
     caption: Osaka International Convention Center (Grand Cube Osaka) — venue of 8ICEGE 2024
   - image: /gallery-photos/osaka-02.jpg
   - image: /gallery-photos/osaka-03.jpg
   - image: /gallery-photos/osaka-04.jpg
-  - image: /gallery-photos/osaka-05.jpg
-  - image: /gallery-photos/osaka-06.jpg
-  - image: /gallery-photos/osaka-07.jpg
-  - image: /gallery-photos/osaka-08.jpg
-  - image: /gallery-photos/osaka-09.jpg
-  - image: /gallery-photos/osaka-10.jpg
-  - image: /gallery-photos/osaka-11.jpg
-  - image: /gallery-photos/osaka-12.jpg
-  - image: /gallery-photos/osaka-13.jpg
   - image: /gallery-photos/osaka-14.jpg
     caption: Kansai Airport
   - image: /gallery-photos/osaka-15.jpg
@@ -264,14 +236,11 @@ journeys:
   - image: /gallery-photos/mussoorie-01.jpg
   - image: /gallery-photos/mussoorie-02.jpg
   - image: /gallery-photos/mussoorie-03.jpg
-  - image: /gallery-photos/mussoorie-04.jpg
   - image: /gallery-photos/mussoorie-05.jpg
-  - image: /gallery-photos/mussoorie-06.jpg
   - image: /gallery-photos/mussoorie-07.jpg
   - image: /gallery-photos/mussoorie-08.jpg
   - image: /gallery-photos/mussoorie-09.jpg
   - image: /gallery-photos/mussoorie-10.jpg
-  - image: /gallery-photos/mussoorie-11.jpg
   - image: /gallery-photos/mussoorie-12.jpg
 - title: Astana
   area: Kazakhstan
@@ -286,6 +255,11 @@ journeys:
   cover: /gallery-photos/astana-18.jpg
   hidden: false
   photos:
+  - image: /gallery-photos/astana-26.jpg
+    caption: Nur Alem sphere, EXPO 2017 site
+  - image: /gallery-photos/astana-25.jpg
+    caption: Nur Alem sphere, EXPO 2017 site
+  - image: /gallery-photos/astana-24.jpg
   - image: /gallery-photos/astana-01.jpg
   - image: /gallery-photos/astana-02.jpg
   - image: /gallery-photos/astana-03.jpg
@@ -297,7 +271,6 @@ journeys:
   - image: /gallery-photos/astana-08.jpg
   - image: /gallery-photos/astana-09.jpg
   - image: /gallery-photos/astana-10.jpg
-  - image: /gallery-photos/astana-11.jpg
   - image: /gallery-photos/astana-12.jpg
     caption: At the 17ARC conference venue
   - image: /gallery-photos/astana-13.jpg
@@ -310,10 +283,3 @@ journeys:
   - image: /gallery-photos/astana-19.jpg
   - image: /gallery-photos/astana-21.jpg
   - image: /gallery-photos/astana-22.jpg
-  - image: /gallery-photos/astana-23.jpg
-  - image: /gallery-photos/astana-24.jpg
-  - image: /gallery-photos/astana-25.jpg
-    caption: Nur Alem sphere, EXPO 2017 site
-  - image: /gallery-photos/astana-26.jpg
-    caption: Nur Alem sphere, EXPO 2017 site
-  - image: /gallery-photos/astana-27.jpg
