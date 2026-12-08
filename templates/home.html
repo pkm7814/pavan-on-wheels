@@ -11,7 +11,7 @@
     <h1><span class="hero-dr">Dr.</span> Pavan<br><em>on Wheels</em></h1>
     <p class="hero-tag">{{ site.tagline.split("—")[0] | trim }}</p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="/journeys/">Explore journeys</a>
+      <a class="btn btn-primary" href="/road-trips/">Road trips</a>
       <a class="btn btn-ghost" href="/rides/">The ride log</a>
     </div>
   </div>
@@ -19,9 +19,9 @@
 
 <section class="odo-band">
   <div class="wrap odo">
-    <div class="odo-item"><span class="odo-num">{{ stats.places }}</span><span class="odo-label">places</span></div>
-    <div class="odo-item"><span class="odo-num">{{ stats.countries }}</span><span class="odo-label">countries &amp; regions</span></div>
-    <div class="odo-item"><span class="odo-num">{{ stats.photos }}</span><span class="odo-label">photos</span></div>
+    <div class="odo-item"><span class="odo-num">{{ stats.road_trips }}</span><span class="odo-label">road trips</span></div>
+    <div class="odo-item"><span class="odo-num">{{ stats.states }}</span><span class="odo-label">Indian states</span></div>
+    <div class="odo-item"><span class="odo-num">{{ stats.abroad_countries }}</span><span class="odo-label">countries &amp; regions abroad</span></div>
     {% if stats.km %}<div class="odo-item"><span class="odo-num">{{ stats.km|km }}</span><span class="odo-label">km ridden</span></div>
     {% else %}<div class="odo-item"><span class="odo-num">∞</span><span class="odo-label">km still to ride</span></div>{% endif %}
   </div>
@@ -39,18 +39,18 @@
 
 <section class="section wrap">
   <div class="section-head">
-    <div><p class="kicker">Latest journeys</p><h2>Where the road went</h2></div>
-    <a class="more" href="/journeys/">All {{ journeys|length }} journeys →</a>
+    <div><p class="kicker">Road trips · India</p><h2>Where the road went</h2></div>
+    <a class="more" href="/road-trips/">All {{ road_trips|length }} road trips →</a>
   </div>
   <div class="grid grid-4">
-    {% for j in (journeys|selectattr('photo_list')|list)[:4] %}{{ journey_card(j) }}{% endfor %}
+    {% for j in (road_trips|selectattr('photo_list')|list)[:4] %}{{ journey_card(j) }}{% endfor %}
   </div>
 </section>
 
 <section class="section map-section">
   <div class="wrap">
     <div class="section-head">
-      <div><p class="kicker">Pins on the map</p><h2>From the Thar to the Himalaya — and beyond</h2></div>
+      <div><p class="kicker">Pins on the map</p><h2>From the Thar to the Himalaya</h2></div>
     </div>
     {{ map_block(map_data) }}
   </div>
@@ -66,6 +66,20 @@
     {% for p in rides.road_photos %}
     <a class="lb-item strip-item" href="{{ p.full }}" data-group="road" data-caption="{{ p.caption }}">{{ img(p, sizes="(max-width: 700px) 80vw, 25vw") }}<span class="cap">{{ p.caption }}</span></a>
     {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if abroad %}
+<section class="section abroad-band">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="kicker">Abroad · international visits</p><h2>Beyond the border</h2><p class="muted">Not by road, but still on the map — conference trips and the cities around them.</p></div>
+      <a class="more" href="/abroad/">All {{ abroad|length }} places abroad →</a>
+    </div>
+    <div class="grid grid-4">
+      {% for j in (abroad|selectattr('photo_list')|list)[:4] %}{{ journey_card(j) }}{% endfor %}
+    </div>
   </div>
 </section>
 {% endif %}

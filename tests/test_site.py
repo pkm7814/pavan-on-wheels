@@ -15,14 +15,14 @@ class SiteTests(unittest.TestCase):
         cls.pages = {p: p.read_text(encoding="utf-8") for p in cls.out.rglob("*.html")}
 
     def test_main_pages_exist(self):
-        for rel in ["index.html", "journeys/index.html", "rides/index.html", "stories/index.html",
+        for rel in ["index.html", "road-trips/index.html", "abroad/index.html", "rides/index.html", "stories/index.html",
                     "about/index.html", "404.html"]:
             self.assertTrue((self.out / rel).exists(), rel)
 
     def test_every_journey_has_a_page(self):
         data = build.load_yaml(ROOT / "data" / "journeys.yaml", {}) or {}
         shown = [j for j in data.get("journeys") or [] if isinstance(j, dict) and j.get("title") and not j.get("hidden")]
-        pages = list((self.out / "journeys").glob("*/index.html"))
+        pages = list((self.out / "road-trips").glob("*/index.html")) + list((self.out / "abroad").glob("*/index.html"))
         self.assertEqual(len(pages), len(shown))
 
     def test_no_inline_scripts_and_csp_present(self):

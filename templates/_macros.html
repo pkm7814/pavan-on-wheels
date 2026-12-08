@@ -7,7 +7,7 @@
   <a href="{{ j.url }}" class="card-link">
     <div class="card-media">
       {% if j.cover_photo %}{{ img(j.cover_photo) }}{% else %}<div class="no-photo">Photos coming soon</div>{% endif %}
-      <span class="badge badge-{{ j.region }}">{{ "India" if j.region == "india" else "Abroad" }}</span>
+      <span class="badge badge-{{ j.region }}">{{ sections[j.region].badge }}</span>
     </div>
     <div class="card-body">
       <p class="eyebrow">{{ j.date }}{% if j.kind %} · {{ j.kind }}{% endif %}</p>

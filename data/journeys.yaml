@@ -1,5 +1,5 @@
 # Journeys = places you have been. Edit in the admin editor (Journeys).
-# region: india | abroad.  lat/lng: Google Maps → right-click the place → click the numbers to copy.
+# region: india (road trips) | abroad (international visits).  lat/lng: Google Maps → right-click the place → click the numbers to copy.
 journeys:
 - title: Hong Kong
   area: Hong Kong
@@ -40,7 +40,7 @@ journeys:
   country: India
   region: india
   date: March 2025
-  kind: Travel
+  kind: Road trip
   lat: 30.0676
   lng: 80.2387
   summary: Kumaon Himalaya in Pithoragarh district — snow peaks over the town, waterfalls and forest roads, with the Katarmal
@@ -74,7 +74,7 @@ journeys:
   country: India
   region: india
   date: January 2025
-  kind: Travel
+  kind: Road trip
   lat: 26.9157
   lng: 70.9083
   summary: The Golden City of the Thar Desert — Jaisalmer Fort by day and night, carved sandstone havelis and narrow golden
@@ -123,7 +123,7 @@ journeys:
   country: India
   region: india
   date: October 2024
-  kind: Travel
+  kind: Road trip
   lat: 30.4894
   lng: 79.2153
   summary: Chopta meadows and the climb to Tungnath, with wide views of the Garhwal Himalaya and long mountain roads along
@@ -203,7 +203,7 @@ journeys:
   country: India
   region: india
   date: February 2024
-  kind: Travel
+  kind: Road trip
   lat: 30.4598
   lng: 78.0644
   summary: The Queen of the Hills — sunsets over the ridges and the lights of the Doon valley at night.

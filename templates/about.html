@@ -9,7 +9,7 @@
   <div class="prose">
     {{ content }}
     {% if rides.bikes %}<h2>What I ride</h2><ul>{% for b in rides.bikes %}<li><strong>{{ b.name }}</strong>{% if b.since %} — since {{ b.since }}{% endif %}</li>{% endfor %}</ul>{% endif %}
-    <p class="about-btns"><a class="btn btn-primary" href="{{ site.professional_site }}">Professional website ↗</a> <a class="btn btn-ghost-dark" href="/journeys/">See the journeys</a></p>
+    <p class="about-btns"><a class="btn btn-primary" href="{{ site.professional_site }}">Professional website ↗</a> <a class="btn btn-ghost-dark" href="/road-trips/">See the road trips</a></p>
   </div>
 </section>
 {% endblock %}

@@ -33,6 +33,17 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 PHOTOS = ROOT / "gallery" / "photos"
 PHOTO_TYPES = {".jpg", ".jpeg", ".png", ".webp"}
+# The two journey tabs: Indian road trips and international visits.
+SECTIONS = {
+    "india": {"key": "india", "path": "road-trips", "nav": "Road Trips", "kicker": "Road trips · India",
+              "title": "Every road, every photo",
+              "lead": "Trips across India by road — from the Thar desert to the Himalaya. Tap a pin or a card to open the photos.",
+              "badge": "Road trip", "unit": "road trips"},
+    "abroad": {"key": "abroad", "path": "abroad", "nav": "Abroad", "kicker": "Abroad · international visits",
+               "title": "Beyond the border",
+               "lead": "International visits — mostly conference trips, with time to explore the cities around them.",
+               "badge": "Abroad", "unit": "places abroad"},
+}
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
@@ -188,9 +199,10 @@ def load_journeys(photos: Photos) -> list[dict]:
         used.add(slug)
         ph = photos.items(j.get("photos"), j["title"])
         cover = photos.get(j.get("cover"), alt=j["title"]) if j.get("cover") else None
-        out.append(dict(j, slug=slug, url=f"/journeys/{slug}/", photo_list=ph,
+        region = "abroad" if str(j.get("region") or "").lower() == "abroad" else "india"
+        out.append(dict(j, slug=slug, url=f"/{SECTIONS[region]['path']}/{slug}/", photo_list=ph,
                         cover_photo=cover or (ph[0] if ph else None),
-                        region=(j.get("region") or "india").lower(),
+                        region=region,
                         lat=num(j.get("lat")), lng=num(j.get("lng"))))
     out.sort(key=lambda j: sort_key(j.get("date")), reverse=True)
     return out
@@ -229,7 +241,7 @@ def load_stories(md, photos: Photos, journeys: list[dict], include_drafts: bool)
     return stories
 
 
-def map_points(journeys, site) -> str:
+def map_points(journeys) -> str:
     pts = [{"t": j["title"], "a": j.get("area", ""), "d": j.get("date", ""), "k": j.get("kind", ""),
             "r": j["region"], "u": j["url"], "lat": j["lat"], "lng": j["lng"]}
            for j in journeys if j["lat"] is not None and j["lng"] is not None]
@@ -260,13 +272,18 @@ def build(include_drafts=False) -> Path:
     intro_photo = photos.get(site.get("intro_image"), alt=site.get("intro_alt", ""))
     countries = sorted({j.get("country") for j in journeys if j.get("country")})
     stats = {"places": len(journeys), "countries": len(countries),
+             "road_trips": sum(j["region"] == "india" for j in journeys),
+             "abroad": sum(j["region"] == "abroad" for j in journeys),
+             "abroad_countries": len({j.get("country") for j in journeys if j["region"] == "abroad" and j.get("country")}),
+             "states": len({j.get("area") for j in journeys if j["region"] == "india" and j.get("area")}),
+             "road_photos_count": sum(len(j["photo_list"]) for j in journeys if j["region"] == "india"),
              "photos": sum(len(j["photo_list"]) for j in journeys), "km": rides["total_km"],
              "rides": len(rides["rides"])}
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
     env.filters["md"] = md_block
     env.filters["km"] = lambda v: f"{v:,.0f}" if v else ""
-    env.globals.update(site=site, year=date.today().year, csp=csp(), stats=stats,
+    env.globals.update(site=site, year=date.today().year, csp=csp(), stats=stats, sections=SECTIONS, prefix=base_path(site),
                        journeys=journeys, rides=rides, stories=stories, hero=hero,
                        intro_photo=intro_photo)
     prefix, written = base_path(site), []
@@ -279,16 +296,22 @@ def build(include_drafts=False) -> Path:
         if url != "/404.html" and not ctx.get("noindex"):
             written.append(url)
 
-    points = map_points(journeys, site)
+    by_sec = {k: [j for j in journeys if j["region"] == k] for k in SECTIONS}
     write("/", "home.html", page={"title": site.get("site_name"), "description": site.get("tagline")},
-          map_data=points)
-    write("/journeys/", "journeys.html", map_data=points,
-          page={"title": "Journeys", "description": "Every place Dr. Pavan Kumar Meena has travelled, with photos and a map."})
-    for i, j in enumerate(journeys):
-        write(j["url"], "journey.html", j=j, newer=journeys[i - 1] if i else None,
-              older=journeys[i + 1] if i + 1 < len(journeys) else None,
-              related=[s for s in stories if s["journey_link"] is j],
-              page={"title": f"{j['title']} — {j.get('area', '')}", "description": j.get("summary", "")})
+          map_data=map_points(by_sec["india"]), road_trips=by_sec["india"], abroad=by_sec["abroad"])
+    for key, sec in SECTIONS.items():
+        lst = by_sec[key]
+        write(f"/{sec['path']}/", "journeys.html", map_data=map_points(lst), sec=sec, items=lst,
+              page={"title": sec["nav"], "description": sec["lead"]})
+        for i, j in enumerate(lst):
+            write(j["url"], "journey.html", j=j, sec=sec, newer=lst[i - 1] if i else None,
+                  older=lst[i + 1] if i + 1 < len(lst) else None,
+                  related=[s for s in stories if s["journey_link"] is j],
+                  page={"title": f"{j['title']} — {j.get('area', '')}", "description": j.get("summary", "")})
+    # old /journeys/ links keep working
+    old = [("/journeys/", "/road-trips/")] + [(f"/journeys/{j['slug']}/", j["url"]) for j in journeys]
+    for src_url, dest in old:
+        write(src_url, "redirect.html", dest=dest, page={"title": "Moved"}, noindex=True)
     write("/rides/", "rides.html", page={"title": "Rides", "description": "Motorbike ride log of Dr. Pavan Kumar Meena."})
     write("/stories/", "stories.html", page={"title": "Stories", "description": "Stories from the road."})
     for s in stories:

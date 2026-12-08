@@ -38,7 +38,7 @@ content:
           - { name: url, label: Link, type: string }
 
   - name: journeys
-    label: Journeys (places + photos)
+    label: "Road Trips & Abroad (places + photos)"
     type: file
     path: data/journeys.yaml
     format: yaml
@@ -52,11 +52,11 @@ content:
           - { name: area, label: "State / country (e.g. Uttarakhand)", type: string }
           - { name: country, label: Country, type: string }
           - name: region
-            label: India or abroad
+            label: "Tab: india = Road Trips, abroad = Abroad"
             type: select
             options: { values: [india, abroad] }
           - { name: date, label: "When (e.g. October 2024)", type: string }
-          - { name: kind, label: "Type (Travel, Bike ride, Conference trip, Trek…)", type: string }
+          - { name: kind, label: "Type (Road trip, Bike ride, Conference trip, Trek…)", type: string }
           - { name: lat, label: "Map latitude (Google Maps → right-click the place → copy the numbers; first number)", type: number }
           - { name: lng, label: "Map longitude (second number)", type: number }
           - { name: summary, label: Short description, type: text }

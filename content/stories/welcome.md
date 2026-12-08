@@ -15,7 +15,8 @@ This site gives them a home.
 
 Here you'll find:
 
-- **Journeys** — every place I've been, with photos and a map.
+- **Road Trips** — my trips across India by road, with photos and a map.
+- **Abroad** — international visits, mostly conference trips.
 - **Rides** — a log of my motorbike rides: the route, the distance and the days on the road.
 - **Stories** — longer write-ups like this one, whenever a trip deserves more than photos.
 

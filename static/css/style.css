@@ -161,7 +161,7 @@ em { font-style: italic; }
 .badge-abroad { background: var(--pine); color: #fff; }
 
 /* ---------- map ---------- */
-.map-section { background: color-mix(in srgb, var(--pine) 9%, var(--bg)); }
+.map-section { background: color-mix(in srgb, var(--accent) 7%, var(--bg)); }
 .map { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); background: #dcd6c8; z-index: 0; }
 .map-tall { height: clamp(360px, 55vh, 560px); }
 .pin span { display: block; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); border: 3px solid #fff; box-shadow: 0 2px 8px rgb(0 0 0 / .4); transition: transform .15s; }
@@ -265,3 +265,7 @@ dialog.lightbox::backdrop { background: rgb(8 8 8 / .94); }
 @media (max-width: 600px) { .lightbox figure { padding: 3.5rem .5rem; } .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; } }
 .home .topbar.over-hero:not(.scrolled) .brand em, .home .topbar.over-hero:not(.scrolled) .brand-mark { color: #ffb37f; }
 .page-head + .section, .page-head + .odo + .section { padding-top: 1rem; }
+.switch { margin: .4rem 0 0; font-weight: 600; }
+.switch a { text-decoration: none; }
+.abroad-band { background: color-mix(in srgb, var(--pine) 9%, var(--bg)); }
+.badge-india { background: var(--accent); color: #fff; }

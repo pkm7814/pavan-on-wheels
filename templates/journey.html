@@ -5,7 +5,7 @@
   {% if j.cover_photo %}<img class="j-hero-img" src="{{ j.cover_photo.full }}" alt="{{ j.cover_photo.alt }}" width="{{ j.cover_photo.full_w }}" height="{{ j.cover_photo.full_h }}">{% endif %}
   <div class="hero-shade"></div>
   <div class="wrap j-hero-text">
-    <a class="back" href="/journeys/">← All journeys</a>
+    <a class="back" href="/{{ sec.path }}/">← All {{ sec.unit }}</a>
     <p class="hero-eyebrow">{{ j.area }}{% if j.country and j.country != j.area %}, {{ j.country }}{% endif %}</p>
     <h1>{{ j.title }}</h1>
     <p class="j-meta"><span>{{ j.date }}</span>{% if j.kind %}<span>{{ j.kind }}</span>{% endif %}{% if j.photo_list %}<span>{{ j.photo_list|length }} photos</span>{% endif %}</p>
@@ -20,7 +20,7 @@
 {% if related %}
 <section class="section wrap"><h2>Stories from this journey</h2><div class="grid grid-3">{% for s in related %}{{ story_card(s) }}{% endfor %}</div></section>
 {% endif %}
-<nav class="wrap pager" aria-label="More journeys">
+<nav class="wrap pager" aria-label="More {{ sec.unit }}">
   {% if newer %}<a href="{{ newer.url }}"><span class="muted">← Newer</span>{{ newer.title }}</a>{% else %}<span></span>{% endif %}
   {% if older %}<a class="right" href="{{ older.url }}"><span class="muted">Older →</span>{{ older.title }}</a>{% endif %}
 </nav>

@@ -16,8 +16,10 @@ strava: ""
 nav:
   - label: Home
     url: /
-  - label: Journeys
-    url: /journeys/
+  - label: Road Trips
+    url: /road-trips/
+  - label: Abroad
+    url: /abroad/
   - label: Rides
     url: /rides/
   - label: Stories
