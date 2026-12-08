@@ -9,24 +9,31 @@ journeys:
   kind: Conference trip
   lat: 22.2783
   lng: 114.1747
-  summary: Presented a paper at the 17th IACMAG conference, then explored the city — Tian Tan Buddha on Lantau Island, the
-    Quarry Bay “Monster Building” and the old double-decker trams.
-  cover: /gallery-photos/hong-kong-09.jpg
+  summary: Presented a paper at the 17th IACMAG conference, then explored the city — the Tian Tan Buddha on Lantau Island,
+    Victoria Harbour, the Quarry Bay "Monster Building", the old double-decker trams and the antique lanes of Sheung Wan.
+  cover: /gallery-photos/hong-kong-20.jpg
   hidden: false
   photos:
+  - image: /gallery-photos/hong-kong-20.jpg
+    caption: Tian Tan (Big) Buddha, Ngong Ping, Lantau Island — reach it by the Ngong Ping 360 cable car
+  - image: /gallery-photos/hong-kong-21.jpg
+    caption: Ngong Ping path to the Buddha, with Lantau Peak behind
+  - image: /gallery-photos/hong-kong-22.jpg
+    caption: Yick Cheong Building ("Monster Building"), Quarry Bay — look straight up from the courtyard
+  - image: /gallery-photos/hong-kong-23.jpg
+    caption: Double-decker "ding ding" tram — an inexpensive way to see Hong Kong Island
+  - image: /gallery-photos/hong-kong-24.jpg
+    caption: Temple Street Night Market gate, Yau Ma Tei
+  - image: /gallery-photos/hong-kong-25.jpg
+    caption: Antique and curio stalls near Hollywood Road, Sheung Wan
+  - image: /gallery-photos/hong-kong-26.jpg
+    caption: Curios, figurines and old coins for sale, Sheung Wan
   - image: /gallery-photos/hong-kong-09.jpg
-    caption: Victoria Harbour
+    caption: Victoria Harbour from the Kowloon side
   - image: /gallery-photos/hong-kong-14.jpg
   - image: /gallery-photos/hong-kong-13.jpg
     caption: Christmas lights in the city
-  - image: /gallery-photos/hong-kong-10.jpg
-  - image: /gallery-photos/hong-kong-01.jpg
-  - image: /gallery-photos/hong-kong-03.jpg
   - image: /gallery-photos/hong-kong-04.jpg
-  - image: /gallery-photos/hong-kong-05.jpg
-    caption: Yick Cheong Building, Quarry Bay
-  - image: /gallery-photos/hong-kong-06.jpg
-    caption: Hong Kong tram
   - image: /gallery-photos/hong-kong-16.jpg
     caption: 1881 Heritage at night
 - title: Macao
@@ -37,10 +44,28 @@ journeys:
   kind: Day trip
   lat: 22.1987
   lng: 113.5439
-  summary: A one-day visit from Hong Kong during the IACMAG 2025 trip.
-  cover: ''
+  summary: 'A day trip by ferry from Hong Kong. The Ruins of St. Paul''s at sunset, the Portuguese-era squares, arcades and
+    churches of the historic centre (a UNESCO World Heritage Site), and the Grand Lisboa lit up at night. Tip: arrive by late
+    afternoon to see the Ruins in daylight, then walk downhill through the old town as the lights come on.'
+  cover: /gallery-photos/macao-01.jpg
   hidden: false
-  photos: []
+  photos:
+  - image: /gallery-photos/macao-01.jpg
+    caption: Ruins of St. Paul's — Macao's best-known landmark; go before sunset
+  - image: /gallery-photos/macao-02.jpg
+    caption: The Ruins and the old town at dusk, from the top of the steps
+  - image: /gallery-photos/macao-03.jpg
+    caption: The square below the Ruins, with the Grand Lisboa tower on the skyline
+  - image: /gallery-photos/macao-04.jpg
+    caption: Portuguese-era arcades in the historic centre
+  - image: /gallery-photos/macao-05.jpg
+    caption: A quiet church square in the old town at night
+  - image: /gallery-photos/macao-06.jpg
+    caption: Colonial-era mansion on a cobbled lane
+  - image: /gallery-photos/macao-07.jpg
+    caption: Grand Lisboa — the lotus-shaped tower, best seen after dark
+  - image: /gallery-photos/macao-08.jpg
+    caption: Neon lights of the Lisboa casinos at night
 - title: Munsiyari
   area: Uttarakhand
   country: India
@@ -134,12 +159,23 @@ journeys:
   lng: 79.2153
   summary: Chopta meadows and the climb to Tungnath, with wide views of the Garhwal Himalaya and long mountain roads along
     the river.
-  cover: /gallery-photos/tungnath-08.jpg
+  cover: /gallery-photos/tungnath-40.jpg
   hidden: false
   photos:
-  - image: /gallery-photos/tungnath-31.jpg
-    caption: Helmet selfie on the Royal Enfield
-  - image: /gallery-photos/tungnath-22.jpg
+  - image: /gallery-photos/tungnath-40.jpg
+    caption: Chopta meadow at sunrise — campsites with Himalayan peaks behind
+  - image: /gallery-photos/tungnath-41.jpg
+    caption: Stone-paved trail from Chopta to Tungnath, before dawn
+  - image: /gallery-photos/tungnath-42.jpg
+    caption: Snow peaks of the Garhwal Himalaya from the trail
+  - image: /gallery-photos/tungnath-43.jpg
+    caption: The trail climbs over open grassland — start early, it gets busy by mid-morning
+  - image: /gallery-photos/tungnath-44.jpg
+    caption: Forested valleys below the trail
+  - image: /gallery-photos/tungnath-45.jpg
+    caption: Cliff-edge viewpoint on the way down
+  - image: /gallery-photos/tungnath-46.jpg
+    caption: Golden hour over the valleys near Chopta
   - image: /gallery-photos/tungnath-34.jpg
     caption: The Garhwal Himalaya from Chopta
   - image: /gallery-photos/tungnath-24.jpg
@@ -182,18 +218,49 @@ journeys:
   cover: /gallery-photos/osaka-10.jpg
   hidden: false
   photos:
+  - image: /gallery-photos/osaka-20.jpg
+    caption: Neon-lit side street in Osaka at night
+  - image: /gallery-photos/osaka-21.jpg
+    caption: Covered shopping arcade — Osaka's arcades are great on a rainy day
   - image: /gallery-photos/osaka-10.jpg
-  - image: /gallery-photos/osaka-08.jpg
-  - image: /gallery-photos/osaka-12.jpg
+    caption: Catching the train at the station
   - image: /gallery-photos/osaka-01.jpg
-    caption: Osaka International Convention Center (Grand Cube Osaka) — venue of 8ICEGE 2024
-  - image: /gallery-photos/osaka-02.jpg
-  - image: /gallery-photos/osaka-03.jpg
+    caption: Grand Cube Osaka — the international convention centre
   - image: /gallery-photos/osaka-04.jpg
   - image: /gallery-photos/osaka-14.jpg
     caption: Kansai Airport
   - image: /gallery-photos/osaka-15.jpg
     caption: Leaving Japan
+- title: Kyoto
+  area: Japan
+  country: Japan
+  region: abroad
+  date: May 2024
+  kind: Day trip
+  lat: 35.0394
+  lng: 135.7292
+  summary: 'A day trip from Osaka to Kinkaku-ji, the Golden Pavilion, and its mirror pond and gardens, then an evening walk
+    in central Kyoto. Tip: go in the late afternoon for warm light on the gold leaf; city buses 101 and 205 stop near the
+    gate.'
+  cover: /gallery-photos/kyoto-01.jpg
+  hidden: false
+  photos:
+  - image: /gallery-photos/kyoto-01.jpg
+    caption: Kinkaku-ji (Golden Pavilion) across Kyoko-chi, the mirror pond
+  - image: /gallery-photos/kyoto-02.jpg
+    caption: The Golden Pavilion from the garden path
+  - image: /gallery-photos/kyoto-03.jpg
+    caption: Reflection of the pavilion in the pond
+  - image: /gallery-photos/kyoto-04.jpg
+    caption: Gold-leaf upper floors and the phoenix on the roof
+  - image: /gallery-photos/kyoto-05.jpg
+    caption: The mirror pond and its pine islands
+  - image: /gallery-photos/kyoto-06.jpg
+    caption: Small waterfall and carved stone along the temple garden
+  - image: /gallery-photos/kyoto-07.jpg
+    caption: Kyoto city bus — the easiest way to reach Kinkaku-ji
+  - image: /gallery-photos/kyoto-08.jpg
+    caption: Evening in central Kyoto
 - title: Hiroshima
   area: Japan
   country: Japan
@@ -214,7 +281,6 @@ journeys:
     caption: Atomic Bomb Dome, Hiroshima Peace Memorial
   - image: /gallery-photos/hiroshima-04.jpg
   - image: /gallery-photos/hiroshima-05.jpg
-  - image: /gallery-photos/hiroshima-06.jpg
   - image: /gallery-photos/hiroshima-07.jpg
   - image: /gallery-photos/hiroshima-08.jpg
     caption: Hiroshima Castle
