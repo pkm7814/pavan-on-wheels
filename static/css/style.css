@@ -65,8 +65,18 @@ em { font-style: italic; }
 .brand { display: flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font: 600 1.25rem/1 var(--serif); }
 .brand em { color: var(--accent); }
 .brand-dr { font-size: .8em; opacity: .75; }
-.brand-mark { width: 30px; height: 30px; color: var(--accent); transition: transform .6s; }
-.brand:hover .brand-mark { transform: rotate(120deg); }
+.brand-mark { width: 54px; height: 34px; color: var(--accent); overflow: visible; }
+.brand-mark .cut { stroke: var(--bg); }
+.brand-mark .wheel { transform-box: fill-box; transform-origin: center; }
+.brand-mark .bike-body { transform-box: fill-box; transform-origin: 50% 100%; }
+/* hover (or keyboard focus): wheels roll forward and the bike rides over a bumpy road */
+.brand:hover .wheel, .brand:focus-visible .wheel { animation: roll .6s linear infinite; }
+.brand:hover .bike-body, .brand:focus-visible .bike-body { animation: bump .3s ease-in-out infinite alternate; }
+/* one short roll when a page opens (also shows phone users that the wheels turn) */
+.brand-mark .wheel { animation: roll .6s linear 2; }
+@keyframes roll { to { transform: rotate(360deg); } }
+@keyframes bump { to { transform: translateY(-.8px) rotate(-1deg); } }
+@media (prefers-reduced-motion: reduce) { .brand-mark .wheel, .brand-mark .bike-body { animation: none !important; } }
 .nav { display: flex; gap: .3rem; }
 .nav a { color: var(--ink); text-decoration: none; font-weight: 500; padding: .45rem .8rem; border-radius: 999px; }
 .nav a:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
@@ -264,8 +274,10 @@ dialog.lightbox::backdrop { background: rgb(8 8 8 / .94); }
 .lightbox button[hidden] { display: none; }
 @media (max-width: 600px) { .lightbox figure { padding: 3.5rem .5rem; } .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; } }
 .home .topbar.over-hero:not(.scrolled) .brand em, .home .topbar.over-hero:not(.scrolled) .brand-mark { color: #ffb37f; }
+.home .topbar.over-hero:not(.scrolled) .brand-mark .cut { stroke: #3a2a1e; }
 .page-head + .section, .page-head + .odo + .section { padding-top: 1rem; }
 .switch { margin: .4rem 0 0; font-weight: 600; }
 .switch a { text-decoration: none; }
 .abroad-band { background: color-mix(in srgb, var(--pine) 9%, var(--bg)); }
 .badge-india { background: var(--accent); color: #fff; }
+.brand:hover { color: var(--ink); }
