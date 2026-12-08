@@ -16,26 +16,20 @@ journeys:
   photos:
   - image: /gallery-photos/hong-kong-20.jpg
     caption: Tian Tan (Big) Buddha, Ngong Ping, Lantau Island — reach it by the Ngong Ping 360 cable car
-  - image: /gallery-photos/hong-kong-21.jpg
-    caption: Ngong Ping path to the Buddha, with Lantau Peak behind
   - image: /gallery-photos/hong-kong-22.jpg
     caption: Yick Cheong Building ("Monster Building"), Quarry Bay — look straight up from the courtyard
+  - image: /gallery-photos/hong-kong-21.jpg
+    caption: Ngong Ping path to the Buddha, with Lantau Peak behind
   - image: /gallery-photos/hong-kong-23.jpg
     caption: Double-decker "ding ding" tram — an inexpensive way to see Hong Kong Island
-  - image: /gallery-photos/hong-kong-24.jpg
-    caption: Temple Street Night Market gate, Yau Ma Tei
-  - image: /gallery-photos/hong-kong-25.jpg
-    caption: Antique and curio stalls near Hollywood Road, Sheung Wan
-  - image: /gallery-photos/hong-kong-26.jpg
-    caption: Curios, figurines and old coins for sale, Sheung Wan
+  - image: /gallery-photos/hong-kong-60.jpg
+    caption: Christmas poinsettias and the Central skyline
   - image: /gallery-photos/hong-kong-09.jpg
     caption: Victoria Harbour from the Kowloon side
-  - image: /gallery-photos/hong-kong-14.jpg
-  - image: /gallery-photos/hong-kong-13.jpg
-    caption: Christmas lights in the city
-  - image: /gallery-photos/hong-kong-04.jpg
-  - image: /gallery-photos/hong-kong-16.jpg
-    caption: 1881 Heritage at night
+  - image: /gallery-photos/hong-kong-24.jpg
+    caption: Temple Street Night Market gate, Yau Ma Tei
+  - image: /gallery-photos/hong-kong-26.jpg
+    caption: Curios, figurines and old coins for sale, Sheung Wan
 - title: Macao
   area: Macao
   country: Macao SAR
@@ -54,16 +48,14 @@ journeys:
     caption: Ruins of St. Paul's — Macao's best-known landmark; go before sunset
   - image: /gallery-photos/macao-02.jpg
     caption: The Ruins and the old town at dusk, from the top of the steps
-  - image: /gallery-photos/macao-03.jpg
-    caption: The square below the Ruins, with the Grand Lisboa tower on the skyline
+  - image: /gallery-photos/macao-07.jpg
+    caption: Grand Lisboa — the lotus-shaped tower, best seen after dark
   - image: /gallery-photos/macao-04.jpg
     caption: Portuguese-era arcades in the historic centre
   - image: /gallery-photos/macao-05.jpg
     caption: A quiet church square in the old town at night
   - image: /gallery-photos/macao-06.jpg
     caption: Colonial-era mansion on a cobbled lane
-  - image: /gallery-photos/macao-07.jpg
-    caption: Grand Lisboa — the lotus-shaped tower, best seen after dark
   - image: /gallery-photos/macao-08.jpg
     caption: Neon lights of the Lisboa casinos at night
 - title: Munsiyari
@@ -79,24 +71,16 @@ journeys:
   cover: /gallery-photos/munsiyari-12.jpg
   hidden: false
   photos:
-  - image: /gallery-photos/munsiyari-01.jpg
-  - image: /gallery-photos/munsiyari-02.jpg
-  - image: /gallery-photos/munsiyari-03.jpg
-    caption: Katarmal Sun Temple
-  - image: /gallery-photos/munsiyari-05.jpg
-  - image: /gallery-photos/munsiyari-06.jpg
-  - image: /gallery-photos/munsiyari-07.jpg
-  - image: /gallery-photos/munsiyari-08.jpg
-  - image: /gallery-photos/munsiyari-09.jpg
-  - image: /gallery-photos/munsiyari-10.jpg
-  - image: /gallery-photos/munsiyari-11.jpg
   - image: /gallery-photos/munsiyari-12.jpg
     caption: The Himalaya from Munsiyari
+  - image: /gallery-photos/munsiyari-16.jpg
+  - image: /gallery-photos/munsiyari-09.jpg
+  - image: /gallery-photos/munsiyari-10.jpg
+  - image: /gallery-photos/munsiyari-01.jpg
+  - image: /gallery-photos/munsiyari-05.jpg
+  - image: /gallery-photos/munsiyari-08.jpg
   - image: /gallery-photos/munsiyari-13.jpg
   - image: /gallery-photos/munsiyari-14.jpg
-  - image: /gallery-photos/munsiyari-15.jpg
-  - image: /gallery-photos/munsiyari-16.jpg
-  - image: /gallery-photos/munsiyari-18.jpg
 - title: Jaisalmer
   area: Rajasthan
   country: India
@@ -110,45 +94,17 @@ journeys:
   cover: /gallery-photos/jaisalmer-07.jpg
   hidden: false
   photos:
-  - image: /gallery-photos/jaisalmer-36.jpg
-    caption: Jaisalmer Fort at night
-  - image: /gallery-photos/jaisalmer-34.jpg
-    caption: Open road into the Thar
-  - image: /gallery-photos/jaisalmer-01.jpg
-  - image: /gallery-photos/jaisalmer-02.jpg
-    caption: Jaisalmer Fort
-  - image: /gallery-photos/jaisalmer-03.jpg
-  - image: /gallery-photos/jaisalmer-04.jpg
-  - image: /gallery-photos/jaisalmer-05.jpg
-  - image: /gallery-photos/jaisalmer-06.jpg
   - image: /gallery-photos/jaisalmer-07.jpg
     caption: Jaisalmer Fort at night
-  - image: /gallery-photos/jaisalmer-08.jpg
   - image: /gallery-photos/jaisalmer-09.jpg
     caption: Jaisalmer Fort
-  - image: /gallery-photos/jaisalmer-10.jpg
-  - image: /gallery-photos/jaisalmer-11.jpg
-  - image: /gallery-photos/jaisalmer-12.jpg
-  - image: /gallery-photos/jaisalmer-13.jpg
-  - image: /gallery-photos/jaisalmer-14.jpg
-  - image: /gallery-photos/jaisalmer-15.jpg
-  - image: /gallery-photos/jaisalmer-16.jpg
-  - image: /gallery-photos/jaisalmer-17.jpg
-  - image: /gallery-photos/jaisalmer-18.jpg
   - image: /gallery-photos/jaisalmer-19.jpg
+  - image: /gallery-photos/jaisalmer-29.jpg
   - image: /gallery-photos/jaisalmer-20.jpg
   - image: /gallery-photos/jaisalmer-21.jpg
-  - image: /gallery-photos/jaisalmer-22.jpg
-  - image: /gallery-photos/jaisalmer-23.jpg
-  - image: /gallery-photos/jaisalmer-24.jpg
-  - image: /gallery-photos/jaisalmer-25.jpg
   - image: /gallery-photos/jaisalmer-27.jpg
-  - image: /gallery-photos/jaisalmer-28.jpg
-  - image: /gallery-photos/jaisalmer-29.jpg
-  - image: /gallery-photos/jaisalmer-30.jpg
-  - image: /gallery-photos/jaisalmer-31.jpg
-  - image: /gallery-photos/jaisalmer-32.jpg
-  - image: /gallery-photos/jaisalmer-33.jpg
+  - image: /gallery-photos/jaisalmer-02.jpg
+    caption: Jaisalmer Fort
 - title: Chopta – Tungnath
   area: Uttarakhand
   country: India
@@ -159,51 +115,23 @@ journeys:
   lng: 79.2153
   summary: Chopta meadows and the climb to Tungnath, with wide views of the Garhwal Himalaya and long mountain roads along
     the river.
-  cover: /gallery-photos/tungnath-40.jpg
+  cover: /gallery-photos/tungnath-34.jpg
   hidden: false
   photos:
-  - image: /gallery-photos/tungnath-40.jpg
-    caption: Chopta meadow at sunrise — campsites with Himalayan peaks behind
-  - image: /gallery-photos/tungnath-41.jpg
-    caption: Stone-paved trail from Chopta to Tungnath, before dawn
-  - image: /gallery-photos/tungnath-42.jpg
-    caption: Snow peaks of the Garhwal Himalaya from the trail
-  - image: /gallery-photos/tungnath-43.jpg
-    caption: The trail climbs over open grassland — start early, it gets busy by mid-morning
-  - image: /gallery-photos/tungnath-44.jpg
-    caption: Forested valleys below the trail
-  - image: /gallery-photos/tungnath-45.jpg
-    caption: Cliff-edge viewpoint on the way down
-  - image: /gallery-photos/tungnath-46.jpg
-    caption: Golden hour over the valleys near Chopta
   - image: /gallery-photos/tungnath-34.jpg
     caption: The Garhwal Himalaya from Chopta
-  - image: /gallery-photos/tungnath-01.jpg
-  - image: /gallery-photos/tungnath-02.jpg
-  - image: /gallery-photos/tungnath-03.jpg
-  - image: /gallery-photos/tungnath-04.jpg
-  - image: /gallery-photos/tungnath-05.jpg
-  - image: /gallery-photos/tungnath-06.jpg
-  - image: /gallery-photos/tungnath-07.jpg
-  - image: /gallery-photos/tungnath-08.jpg
-  - image: /gallery-photos/tungnath-09.jpg
-  - image: /gallery-photos/tungnath-10.jpg
-  - image: /gallery-photos/tungnath-11.jpg
-  - image: /gallery-photos/tungnath-12.jpg
-  - image: /gallery-photos/tungnath-13.jpg
-  - image: /gallery-photos/tungnath-14.jpg
-  - image: /gallery-photos/tungnath-15.jpg
-  - image: /gallery-photos/tungnath-16.jpg
-  - image: /gallery-photos/tungnath-17.jpg
-  - image: /gallery-photos/tungnath-18.jpg
-  - image: /gallery-photos/tungnath-19.jpg
-  - image: /gallery-photos/tungnath-20.jpg
-  - image: /gallery-photos/tungnath-21.jpg
-  - image: /gallery-photos/tungnath-26.jpg
+  - image: /gallery-photos/tungnath-60.jpg
+    caption: Rhododendron silhouettes against the snow peaks, early morning
+  - image: /gallery-photos/tungnath-61.jpg
+    caption: Lone tree on a mossy boulder above Chopta
   - image: /gallery-photos/tungnath-28.jpg
-  - image: /gallery-photos/tungnath-29.jpg
-  - image: /gallery-photos/tungnath-32.jpg
-    caption: Garhwal road from the saddle
+  - image: /gallery-photos/tungnath-43.jpg
+    caption: The trail climbs over open grassland — start early, it gets busy by mid-morning
+  - image: /gallery-photos/tungnath-12.jpg
+  - image: /gallery-photos/tungnath-06.jpg
+  - image: /gallery-photos/tungnath-62.jpg
+    caption: The river gorge on the drive up to Chopta
+  - image: /gallery-photos/tungnath-14.jpg
 - title: Osaka
   area: Japan
   country: Japan
@@ -214,16 +142,16 @@ journeys:
   lng: 135.5023
   summary: 8th International Conference on Earthquake Geotechnical Engineering (8ICEGE 2024) — conference days and evening
     walks along Osaka’s canals.
-  cover: /gallery-photos/osaka-10.jpg
+  cover: /gallery-photos/osaka-04.jpg
   hidden: false
   photos:
+  - image: /gallery-photos/osaka-04.jpg
+  - image: /gallery-photos/osaka-60.jpg
+    caption: Busy crossing in central Osaka
+  - image: /gallery-photos/osaka-61.jpg
+    caption: Glass towers of central Osaka
   - image: /gallery-photos/osaka-20.jpg
     caption: Neon-lit side street in Osaka at night
-  - image: /gallery-photos/osaka-10.jpg
-    caption: Catching the train at the station
-  - image: /gallery-photos/osaka-01.jpg
-    caption: Grand Cube Osaka — the international convention centre
-  - image: /gallery-photos/osaka-04.jpg
   - image: /gallery-photos/osaka-14.jpg
     caption: Kansai Airport
   - image: /gallery-photos/osaka-15.jpg
@@ -244,20 +172,18 @@ journeys:
   photos:
   - image: /gallery-photos/kyoto-01.jpg
     caption: Kinkaku-ji (Golden Pavilion) across Kyoko-chi, the mirror pond
-  - image: /gallery-photos/kyoto-02.jpg
-    caption: The Golden Pavilion from the garden path
+  - image: /gallery-photos/kyoto-60.jpg
+    caption: Kinkaku-ji framed by garden pines, with the Kyoto hills behind
   - image: /gallery-photos/kyoto-03.jpg
     caption: Reflection of the pavilion in the pond
+  - image: /gallery-photos/kyoto-02.jpg
+    caption: The Golden Pavilion from the garden path
   - image: /gallery-photos/kyoto-04.jpg
     caption: Gold-leaf upper floors and the phoenix on the roof
-  - image: /gallery-photos/kyoto-05.jpg
-    caption: The mirror pond and its pine islands
-  - image: /gallery-photos/kyoto-06.jpg
-    caption: Small waterfall and carved stone along the temple garden
-  - image: /gallery-photos/kyoto-07.jpg
-    caption: Kyoto city bus — the easiest way to reach Kinkaku-ji
-  - image: /gallery-photos/kyoto-08.jpg
-    caption: Evening in central Kyoto
+  - image: /gallery-photos/kyoto-61.jpg
+    caption: The pavilion against the afternoon sun
+  - image: /gallery-photos/kyoto-62.jpg
+    caption: Temple roof detail on the way out
 - title: Hiroshima
   area: Japan
   country: Japan
@@ -270,18 +196,14 @@ journeys:
   cover: /gallery-photos/hiroshima-02.jpg
   hidden: false
   photos:
-  - image: /gallery-photos/hiroshima-01.jpg
-    caption: Atomic Bomb Dome, Hiroshima Peace Memorial
   - image: /gallery-photos/hiroshima-02.jpg
     caption: Atomic Bomb Dome, Hiroshima Peace Memorial
   - image: /gallery-photos/hiroshima-03.jpg
     caption: Atomic Bomb Dome, Hiroshima Peace Memorial
-  - image: /gallery-photos/hiroshima-04.jpg
-  - image: /gallery-photos/hiroshima-05.jpg
-  - image: /gallery-photos/hiroshima-07.jpg
+  - image: /gallery-photos/hiroshima-09.jpg
   - image: /gallery-photos/hiroshima-08.jpg
     caption: Hiroshima Castle
-  - image: /gallery-photos/hiroshima-09.jpg
+  - image: /gallery-photos/hiroshima-07.jpg
   - image: /gallery-photos/hiroshima-10.jpg
     caption: Hiroshima tram
 - title: Mussoorie
@@ -293,18 +215,15 @@ journeys:
   lat: 30.4598
   lng: 78.0644
   summary: The Queen of the Hills — sunsets over the ridges and the lights of the Doon valley at night.
-  cover: /gallery-photos/mussoorie-05.jpg
+  cover: /gallery-photos/mussoorie-08.jpg
   hidden: false
   photos:
-  - image: /gallery-photos/mussoorie-01.jpg
-  - image: /gallery-photos/mussoorie-02.jpg
+  - image: /gallery-photos/mussoorie-08.jpg
+  - image: /gallery-photos/mussoorie-09.jpg
   - image: /gallery-photos/mussoorie-03.jpg
   - image: /gallery-photos/mussoorie-05.jpg
   - image: /gallery-photos/mussoorie-07.jpg
-  - image: /gallery-photos/mussoorie-08.jpg
-  - image: /gallery-photos/mussoorie-09.jpg
-  - image: /gallery-photos/mussoorie-10.jpg
-  - image: /gallery-photos/mussoorie-12.jpg
+  - image: /gallery-photos/mussoorie-01.jpg
 - title: Astana
   area: Kazakhstan
   country: Kazakhstan
@@ -318,31 +237,13 @@ journeys:
   cover: /gallery-photos/astana-18.jpg
   hidden: false
   photos:
-  - image: /gallery-photos/astana-26.jpg
-    caption: Nur Alem sphere, EXPO 2017 site
-  - image: /gallery-photos/astana-25.jpg
-    caption: Nur Alem sphere, EXPO 2017 site
-  - image: /gallery-photos/astana-24.jpg
-  - image: /gallery-photos/astana-01.jpg
-  - image: /gallery-photos/astana-02.jpg
-  - image: /gallery-photos/astana-03.jpg
-  - image: /gallery-photos/astana-04.jpg
-  - image: /gallery-photos/astana-05.jpg
-    caption: Nur Alem sphere, EXPO 2017 site
-  - image: /gallery-photos/astana-06.jpg
-  - image: /gallery-photos/astana-07.jpg
-  - image: /gallery-photos/astana-08.jpg
-  - image: /gallery-photos/astana-09.jpg
-  - image: /gallery-photos/astana-10.jpg
-  - image: /gallery-photos/astana-12.jpg
-    caption: At the 17ARC conference venue
-  - image: /gallery-photos/astana-13.jpg
-    caption: Nur Alem sphere, EXPO 2017 site
-  - image: /gallery-photos/astana-14.jpg
-  - image: /gallery-photos/astana-16.jpg
-  - image: /gallery-photos/astana-17.jpg
   - image: /gallery-photos/astana-18.jpg
     caption: Baiterek Tower, Astana
-  - image: /gallery-photos/astana-19.jpg
-  - image: /gallery-photos/astana-21.jpg
   - image: /gallery-photos/astana-22.jpg
+  - image: /gallery-photos/astana-19.jpg
+  - image: /gallery-photos/astana-10.jpg
+  - image: /gallery-photos/astana-03.jpg
+  - image: /gallery-photos/astana-06.jpg
+  - image: /gallery-photos/astana-02.jpg
+  - image: /gallery-photos/astana-25.jpg
+    caption: Nur Alem sphere, EXPO 2017 site
