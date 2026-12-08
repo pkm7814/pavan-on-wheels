@@ -33,7 +33,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 96px; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.65 var(--sans); }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--accent); text-underline-offset: 3px; }
@@ -61,11 +61,12 @@ em { font-style: italic; }
 
 /* ---------- header ---------- */
 .topbar { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
-.topbar-in { display: flex; align-items: center; justify-content: space-between; height: 66px; }
-.brand { display: flex; align-items: center; gap: .6rem; color: var(--ink); text-decoration: none; font: 600 1.25rem/1 var(--serif); }
+.topbar-in { display: flex; align-items: center; justify-content: space-between; height: 80px; }
+.brand { display: flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; font: 600 1.25rem/1 var(--serif); }
 .brand em { color: var(--accent); }
 .brand-dr { font-size: .8em; opacity: .75; }
-.brand-mark { width: 60px; height: 42px; color: var(--accent); }
+.brand-mark { width: 92px; height: 64px; flex-shrink: 0; color: var(--accent); }
+@media (max-width: 760px) { .brand-mark { width: 70px; height: 49px; } }
 .brand-mark .cut-fill { fill: var(--bg); }
 .brand-mark .wheel { transform-box: view-box; }   /* each wheel's centre is set on the element */
 /* hover (or keyboard focus): both wheels roll forward */
@@ -89,7 +90,7 @@ em { font-style: italic; }
 
 @media (max-width: 760px) {
   .nav-toggle { display: block; }
-  .nav { position: fixed; inset: 66px 0 auto; flex-direction: column; padding: 1rem 1.25rem 1.5rem; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); transform: translateY(-120%); transition: transform .3s; }
+  .nav { position: fixed; inset: 80px 0 auto; flex-direction: column; padding: 1rem 1.25rem 1.5rem; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); transform: translateY(-120%); transition: transform .3s; }
   .nav a { padding: .8rem 1rem; font-size: 1.1rem; color: var(--ink) !important; }
   .nav-open .nav { transform: none; }
   .nav-open .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }

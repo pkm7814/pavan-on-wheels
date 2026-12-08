@@ -2,7 +2,7 @@
 (function () {
   document.addEventListener("DOMContentLoaded", () => {
     if (typeof L === "undefined") return;
-    const base = (document.querySelector("link[rel=stylesheet][href$='css/style.css']").getAttribute("href") || "").replace(/css\/style\.css$/, "");
+    const base = (document.querySelector("link[rel=stylesheet][href*='css/style.css']").getAttribute("href") || "").replace(/css\/style\.css(\?.*)?$/, "");
     document.querySelectorAll("[data-map]").forEach((el) => {
       const dataEl = el.nextElementSibling;
       let pts = [];

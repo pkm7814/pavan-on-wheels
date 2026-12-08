@@ -264,6 +264,14 @@ def build(include_drafts=False) -> Path:
     shutil.copytree(ROOT / "static", OUT)
     (OUT / ".nojekyll").write_text("")
 
+    # Cache-busting: every CSS/JS link gets ?v=<content hash>, so browsers never mix an
+    # old stylesheet with a new page after an update.
+    import hashlib
+    versions = {}
+    for f in list((OUT / "css").glob("*.css")) + list((OUT / "js").glob("*.js")):
+        rel = "/" + f.relative_to(OUT).as_posix()
+        versions[rel] = hashlib.sha1(f.read_bytes()).hexdigest()[:10]
+
     photos = Photos(OUT / "photos")
     journeys = load_journeys(photos)
     rides = load_rides(photos, journeys)
@@ -292,6 +300,8 @@ def build(include_drafts=False) -> Path:
         dest = OUT / "404.html" if url == "/404.html" else OUT / url.strip("/") / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
         html_out = env.get_template(template).render(url=url, **ctx)
+        for rel, ver in versions.items():
+            html_out = html_out.replace(f'"{rel}"', f'"{rel}?v={ver}"')
         dest.write_text(prefix_paths(html_out, prefix), encoding="utf-8")
         if url != "/404.html" and not ctx.get("noindex"):
             written.append(url)
